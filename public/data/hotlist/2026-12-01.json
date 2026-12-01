@@ -1,0 +1,585 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-01T18:47:16.279473",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "trustno1-coder/VIctory-NVIDIA",
+        "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan",
+        "stars": 11428,
+        "language": "Rust",
+        "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+        "created": "2026-11-25"
+      },
+      {
+        "rank": 2,
+        "name": "alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 4518,
+        "language": "Assembly",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "created": "2026-11-25"
+      },
+      {
+        "rank": 3,
+        "name": "nexu-io/opengame",
+        "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
+        "stars": 4485,
+        "language": "TypeScript",
+        "url": "https://github.com/nexu-io/opengame",
+        "created": "2026-11-25"
+      },
+      {
+        "rank": 4,
+        "name": "Reukix/Reloc",
+        "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+        "stars": 4456,
+        "language": "Swift",
+        "url": "https://github.com/Reukix/Reloc",
+        "created": "2026-11-25"
+      },
+      {
+        "rank": 5,
+        "name": "gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 3505,
+        "language": "Python",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 6,
+        "name": "QuixiAI/nvdriver",
+        "description": "",
+        "stars": 3505,
+        "language": "Rust",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 7,
+        "name": "readmet3xt-lab/foxhound",
+        "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+        "stars": 2585,
+        "language": "Rust",
+        "url": "https://github.com/readmet3xt-lab/foxhound",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 8,
+        "name": "Leaf82770/windows-mica-backdrop-customizer",
+        "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+        "stars": 2131,
+        "language": "C#",
+        "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 9,
+        "name": "quartzdev666/windows-pdf-editor",
+        "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+        "stars": 2111,
+        "language": "Python",
+        "url": "https://github.com/quartzdev666/windows-pdf-editor",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 10,
+        "name": "hollow-445/windows-keyboard-manager",
+        "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+        "stars": 2030,
+        "language": "Haskell",
+        "url": "https://github.com/hollow-445/windows-keyboard-manager",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 11,
+        "name": "Quill400/windows-image-viewer",
+        "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+        "stars": 2010,
+        "language": "C++",
+        "url": "https://github.com/Quill400/windows-image-viewer",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 12,
+        "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+        "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+        "stars": 1980,
+        "language": "C++",
+        "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 13,
+        "name": "riveran0226/windows-explorer-blur-mica",
+        "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+        "stars": 1947,
+        "language": "C++",
+        "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 14,
+        "name": "nocta1554/windows-video-downloader-gui",
+        "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+        "stars": 1782,
+        "language": "C++",
+        "url": "https://github.com/nocta1554/windows-video-downloader-gui",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 15,
+        "name": "Loris-593/notebook-fan-control-windows",
+        "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+        "stars": 1776,
+        "language": "C#",
+        "url": "https://github.com/Loris-593/notebook-fan-control-windows",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 16,
+        "name": "Red2076-arch/waifu2x-image-upscaler-windows",
+        "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+        "stars": 1683,
+        "language": "C++",
+        "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 17,
+        "name": "Ash793318/windows-hardware-monitor",
+        "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
+        "stars": 1677,
+        "language": "C#",
+        "url": "https://github.com/Ash793318/windows-hardware-monitor",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 18,
+        "name": "sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "stars": 1652,
+        "language": "Rust",
+        "url": "https://github.com/sol1560/Captae",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 19,
+        "name": "beautifulrem/tdl-next",
+        "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "stars": 1457,
+        "language": "Rust",
+        "url": "https://github.com/beautifulrem/tdl-next",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 20,
+        "name": "Kite725/doom-engine-windows",
+        "description": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
+        "stars": 1408,
+        "language": "C++",
+        "url": "https://github.com/Kite725/doom-engine-windows",
+        "created": "2026-11-29"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+        "authors": [
+          "Chenchen Jing",
+          "Hongli Guo",
+          "Huarong Jia",
+          "Tianwei Bai",
+          "Che Sun"
+        ],
+        "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while dete",
+        "url": "http://arxiv.org/abs/2611.41910v1",
+        "pdf": "https://arxiv.org/pdf/2611.41910v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+        "authors": [
+          "Xueyi Liu",
+          "Haozhe Cui",
+          "Xizhe Feng",
+          "He Wang",
+          "Li Yi"
+        ],
+        "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable executio",
+        "url": "http://arxiv.org/abs/2611.41908v1",
+        "pdf": "https://arxiv.org/pdf/2611.41908v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+        "authors": [
+          "Hongyi Tao",
+          "Dingzhi Yu",
+          "Difan Zou",
+          "Lijun Zhang"
+        ],
+        "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions,",
+        "url": "http://arxiv.org/abs/2611.41906v1",
+        "pdf": "https://arxiv.org/pdf/2611.41906v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "authors": [
+          "Zisu Huang",
+          "Zicong Zhang",
+          "Jingwen Xu",
+          "Rui Wang",
+          "Yifan Yang"
+        ],
+        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight conn",
+        "url": "http://arxiv.org/abs/2611.41901v1",
+        "pdf": "https://arxiv.org/pdf/2611.41901v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "The Emergence of Action Spaces in Reinforcement Learning",
+        "authors": [
+          "Dengzhe Hou",
+          "Fangzhou Lin",
+          "Xueying Zhan",
+          "Kazunori D Yamada"
+        ],
+        "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent ",
+        "url": "http://arxiv.org/abs/2611.41888v1",
+        "pdf": "https://arxiv.org/pdf/2611.41888v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+        "authors": [
+          "Tobias Möltner",
+          "Peter Manzl",
+          "Sebastian Weyrer",
+          "Michael Pieber"
+        ],
+        "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch conveys the same mechanical system compactly. This study investigates whether Vision Language Models",
+        "url": "http://arxiv.org/abs/2611.41871v1",
+        "pdf": "https://arxiv.org/pdf/2611.41871v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "MExAS: Measuring Exhaustive Agentic Search",
+        "authors": [
+          "Lyuxin David Zhang",
+          "Dan Roth",
+          "Tomer Wolfson"
+        ],
+        "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely overlooked the problem of exhaustive search: identifying every relevant answer within a large-scale c",
+        "url": "http://arxiv.org/abs/2611.41869v1",
+        "pdf": "https://arxiv.org/pdf/2611.41869v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+        "authors": [
+          "Milad Aghajohari",
+          "Kamran Chitsaz",
+          "Sarath Chandar",
+          "Alessandro Sordoni",
+          "Michael Noukhovitch"
+        ],
+        "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Th",
+        "url": "http://arxiv.org/abs/2611.41862v1",
+        "pdf": "https://arxiv.org/pdf/2611.41862v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+        "authors": [
+          "Stavros Anangou",
+          "Christoph Salge"
+        ],
+        "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence elections or pricing algorithms tacitly collude. Norms are a key ingredient for understanding and steering ",
+        "url": "http://arxiv.org/abs/2611.41836v1",
+        "pdf": "https://arxiv.org/pdf/2611.41836v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+        "authors": [
+          "Yifei Dong",
+          "Fengyi Wu",
+          "Yetong Sha",
+          "Lingdong Kong",
+          "Wei Chow"
+        ],
+        "summary": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reci",
+        "url": "http://arxiv.org/abs/2611.41827v1",
+        "pdf": "https://arxiv.org/pdf/2611.41827v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+        "authors": [
+          "Mohammed Wattad",
+          "Tamir Shor",
+          "Alexander M. Bronstein"
+        ],
+        "summary": "Adapting a pretrained denoiser to a new camera from four labeled pairs raises its mean PSNR but leaves many crops worse, and no label at deployment reveals which. Common controllers scale every correction by one shared amount, leaving harmed crops unprotected. We give each crop its own dose c, the f",
+        "url": "http://arxiv.org/abs/2611.41823v1",
+        "pdf": "https://arxiv.org/pdf/2611.41823v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "A Self-Hosted, Time-Budgeted Agent for Lean Proof Refactoring with an Open-Weight Model",
+        "authors": [
+          "Ke Zhang",
+          "Pengzhen Lin",
+          "Zhouxing Shi",
+          "Maziar Raissi"
+        ],
+        "summary": "We describe our open-track entry in the Lean Refactor Arena, a general LLM agent harness for formal theorem proving and proof refactoring rather than a trained model: it applies to any Lean 4 proof (including Mathlib-based projects), and its prompts contain no proof techniques or content written for",
+        "url": "http://arxiv.org/abs/2611.41820v1",
+        "pdf": "https://arxiv.org/pdf/2611.41820v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference",
+        "authors": [
+          "Riccardo Zaccone",
+          "Avi Trost",
+          "Martín Bravo",
+          "Xinyang Xu",
+          "Alexander Yun"
+        ],
+        "summary": "LLMs require a significant amount of resources during autoregressive generation, but not all tokens are equal. Token prediction is a task of varying difficulty, but monolithic architectures allocate the same compute regardless of the difficulty of prediction. Progressive inference, where representat",
+        "url": "http://arxiv.org/abs/2611.41819v1",
+        "pdf": "https://arxiv.org/pdf/2611.41819v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "FormalGen: Agentic formalization and verification of physical mechanisms for compositional design",
+        "authors": [
+          "Lee Marom",
+          "Markus J. Buehler"
+        ],
+        "summary": "Artificial intelligence (AI) is undergoing a transition from open-ended to formal mathematical reasoning. Can a similar transition be achieved in the physical sciences, where discovery also requires constructing, composing and testing representations of physical reality? Here we introduce FormalGen,",
+        "url": "http://arxiv.org/abs/2611.41809v1",
+        "pdf": "https://arxiv.org/pdf/2611.41809v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
+        "authors": [
+          "Dimitrios Andreakis",
+          "Robert E. Blackwell",
+          "Anthony G. Cohn",
+          "Manolis Koubarakis"
+        ],
+        "summary": "Cohn and Blackwell (2024, 2025) found that small language models achieve substantially lower accuracy than large language models on cardinal direction reasoning tasks. This capability gap poses a substantial barrier to deploying spatially-aware autonomous agents on resource-constrained edge devices ",
+        "url": "http://arxiv.org/abs/2611.41807v1",
+        "pdf": "https://arxiv.org/pdf/2611.41807v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Priced, not passed: what accounting agents actually lose in a SPED-native audit environment",
+        "authors": [
+          "Caio Theodoro",
+          "Matheus Theodoro"
+        ],
+        "summary": "Agent evaluations usually score tasks as passed or failed, while economic errors are priced asymmetrically in currency. malha generates a synthetic Brazilian company's complete fiscal year---NF-e XMLs, double-entry journal, trial balances, rendered scanned source documents, and statutory ECD and EFD",
+        "url": "http://arxiv.org/abs/2611.41804v1",
+        "pdf": "https://arxiv.org/pdf/2611.41804v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "LLMs Leak Secrets Through Unrelated Outputs",
+        "authors": [
+          "Kayshav Bhardwaj",
+          "Yigitcan Kaya",
+          "Christopher Kruegel",
+          "Giovanni Vigna"
+        ],
+        "summary": "Privacy defenses for large language models (LLMs) generally assume that confidential context remains safe unless a response repeats or implies it. We show that secrets in a model's context also perturb its token probability distribution on unrequested tasks, creating an inference-time statistical ch",
+        "url": "http://arxiv.org/abs/2611.41785v1",
+        "pdf": "https://arxiv.org/pdf/2611.41785v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+        "authors": [
+          "Caio Theodoro"
+        ],
+        "summary": "An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over several incomplete logs. Five pre-registered s",
+        "url": "http://arxiv.org/abs/2611.41784v1",
+        "pdf": "https://arxiv.org/pdf/2611.41784v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+        "authors": [
+          "Junchen Liu",
+          "Wei Xiong",
+          "Ruofan Liang",
+          "Xuanchi Ren",
+          "Zian Wang"
+        ],
+        "summary": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of th",
+        "url": "http://arxiv.org/abs/2611.41781v1",
+        "pdf": "https://arxiv.org/pdf/2611.41781v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions in Stateful Tool Use",
+        "authors": [
+          "Marek Šuppa",
+          "Jaroslav Kopčan"
+        ],
+        "summary": "When a tool updates a record, leaving a field out can keep it unchanged or reset it to a default. LeaveItOutBench tests how large language models (LLMs) handle omitted fields, empty or falsy values, explicit null and values that match the default in stateful function calling. Each task pair changes ",
+        "url": "http://arxiv.org/abs/2611.41768v1",
+        "pdf": "https://arxiv.org/pdf/2611.41768v1",
+        "published": "2026-11-30",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+        "authors": [
+          "Iris Liao",
+          "Maximilian Krahn",
+          "Emre Ulusoy",
+          "Lennart Bastian",
+          "Tolga Birdal"
+        ],
+        "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used f",
+        "url": "http://arxiv.org/abs/2611.41894v1",
+        "pdf": "https://arxiv.org/pdf/2611.41894v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+        "authors": [
+          "Guy Levy",
+          "Dana Cohen-Bar",
+          "Dor Verbin",
+          "Or Patashnik",
+          "Daniel Cohen-Or"
+        ],
+        "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global opti",
+        "url": "http://arxiv.org/abs/2611.41893v1",
+        "pdf": "https://arxiv.org/pdf/2611.41893v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+        "authors": [
+          "Dravyansh Sharma"
+        ],
+        "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared mu",
+        "url": "http://arxiv.org/abs/2611.41887v1",
+        "pdf": "https://arxiv.org/pdf/2611.41887v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+        "authors": [
+          "Ben Krause"
+        ],
+        "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 18 Pro, it generates 14.1 tokens/s at short context and 9.9 tokens/s when answering a question about ",
+        "url": "http://arxiv.org/abs/2611.41874v1",
+        "pdf": "https://arxiv.org/pdf/2611.41874v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+        "authors": [
+          "Engin Deniz Alpman",
+          "Hüseyin Oktay Altun"
+        ],
+        "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only probe trained on one model can transfer to another from unlabeled text. Across six models from four fami",
+        "url": "http://arxiv.org/abs/2611.41870v1",
+        "pdf": "https://arxiv.org/pdf/2611.41870v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+        "authors": [
+          "Nicholas CL Beale"
+        ],
+        "summary": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measures the size of fixes, the rate at which code of a given age is found to need fixing, and how that rat",
+        "url": "http://arxiv.org/abs/2611.41856v1",
+        "pdf": "https://arxiv.org/pdf/2611.41856v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+        "authors": [
+          "Subati Abulikemu",
+          "John Suckling",
+          "Michail Mamalakis"
+        ],
+        "summary": "Neural systems comprise units with varying intrinsic timescales, but how this heterogeneity contributes to temporal computation and interacts with recurrent dynamics is not fully resolved. We show that intrinsic heterogeneity provides a richer temporal basis for a readout; however, in our temporal t",
+        "url": "http://arxiv.org/abs/2611.41851v1",
+        "pdf": "https://arxiv.org/pdf/2611.41851v1",
+        "published": "2026-11-30",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
