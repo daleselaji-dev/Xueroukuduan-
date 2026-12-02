@@ -1,0 +1,555 @@
+{
+  "date": "2026-12-02",
+  "generated": "2026-12-02T23:58:12.733207",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "QuixiAI/nvdriver",
+        "description": "",
+        "stars": 5625,
+        "language": "Rust",
+        "url": "https://github.com/QuixiAI/nvdriver",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 2,
+        "name": "gary23w/f-ck_data_brokers",
+        "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+        "stars": 4088,
+        "language": "Python",
+        "url": "https://github.com/gary23w/f-ck_data_brokers",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 3,
+        "name": "readmet3xt-lab/foxhound",
+        "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
+        "stars": 3250,
+        "language": "Rust",
+        "url": "https://github.com/readmet3xt-lab/foxhound",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 4,
+        "name": "sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "stars": 1771,
+        "language": "Rust",
+        "url": "https://github.com/sol1560/Captae",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 5,
+        "name": "Nwflower/Reims-Go",
+        "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "stars": 1764,
+        "language": "Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "created": "2026-11-28"
+      },
+      {
+        "rank": 6,
+        "name": "beautifulrem/tdl-next",
+        "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+        "stars": 1762,
+        "language": "Rust",
+        "url": "https://github.com/beautifulrem/tdl-next",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 7,
+        "name": "lobomfz/VIctory-xmem",
+        "description": "",
+        "stars": 1532,
+        "language": "Rust",
+        "url": "https://github.com/lobomfz/VIctory-xmem",
+        "created": "2026-11-28"
+      },
+      {
+        "rank": 8,
+        "name": "DoubleGhosty/cool_fox",
+        "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+        "stars": 1281,
+        "language": "Rust",
+        "url": "https://github.com/DoubleGhosty/cool_fox",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 9,
+        "name": "Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "stars": 1160,
+        "language": "TypeScript",
+        "url": "https://github.com/Wangdev0/ebti",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 10,
+        "name": "gokayfem/glsl-studies",
+        "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+        "stars": 1121,
+        "language": "GLSL",
+        "url": "https://github.com/gokayfem/glsl-studies",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 11,
+        "name": "ZiZc3/VI-Patch",
+        "description": "VI patches for PS5",
+        "stars": 1109,
+        "language": "C",
+        "url": "https://github.com/ZiZc3/VI-Patch",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 12,
+        "name": "eikkapine/jaxe",
+        "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+        "stars": 1013,
+        "language": "Rust",
+        "url": "https://github.com/eikkapine/jaxe",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 13,
+        "name": "EchoStretch/kstuff-ng",
+        "description": "",
+        "stars": 969,
+        "language": "C",
+        "url": "https://github.com/EchoStretch/kstuff-ng",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 14,
+        "name": "dazacode/vilauncher",
+        "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+        "stars": 925,
+        "language": "Rust",
+        "url": "https://github.com/dazacode/vilauncher",
+        "created": "2026-11-27"
+      },
+      {
+        "rank": 15,
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "stars": 811,
+        "language": "HTML",
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "created": "2026-12-01"
+      },
+      {
+        "rank": 16,
+        "name": "wespreadjam/openaeo",
+        "description": "",
+        "stars": 758,
+        "language": "Python",
+        "url": "https://github.com/wespreadjam/openaeo",
+        "created": "2026-11-29"
+      },
+      {
+        "rank": 17,
+        "name": "antfu/img-auto-parallax",
+        "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "stars": 751,
+        "language": "TypeScript",
+        "url": "https://github.com/antfu/img-auto-parallax",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 18,
+        "name": "sherwinvishesh/clara",
+        "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+        "stars": 747,
+        "language": "TypeScript",
+        "url": "https://github.com/sherwinvishesh/clara",
+        "created": "2026-11-26"
+      },
+      {
+        "rank": 19,
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 745,
+        "language": "C++",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 20,
+        "name": "HSgod/ps5-fpsunlocker-gta6",
+        "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+        "stars": 694,
+        "language": "C",
+        "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+        "created": "2026-11-26"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+        "authors": [
+          "John Lau",
+          "Ziheng Tan",
+          "Chenyu Lu",
+          "Sing Wing Shu",
+          "Ben Fei"
+        ],
+        "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ",
+        "url": "http://arxiv.org/abs/2612.02456v1",
+        "pdf": "https://arxiv.org/pdf/2612.02456v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "WASD: Writing Agents Steer Dreams",
+        "authors": [
+          "Xi Lin",
+          "Zhixu Li",
+          "Wenqian Zhang",
+          "Zhenghao Ni",
+          "Dayong Fang"
+        ],
+        "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably",
+        "url": "http://arxiv.org/abs/2612.02446v1",
+        "pdf": "https://arxiv.org/pdf/2612.02446v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+        "authors": [
+          "Minkyeong Jeon",
+          "Seokju Cho",
+          "Eunju Yang",
+          "Donghwan Shin",
+          "Honggyu An"
+        ],
+        "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, ",
+        "url": "http://arxiv.org/abs/2612.02447v1",
+        "pdf": "https://arxiv.org/pdf/2612.02447v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "authors": [
+          "Zezi Zeng",
+          "Yuke Zhao",
+          "Muzhao Tian",
+          "Yifan Yang",
+          "Qi Dai"
+        ],
+        "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool sui",
+        "url": "http://arxiv.org/abs/2612.02442v1",
+        "pdf": "https://arxiv.org/pdf/2612.02442v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+        "authors": [
+          "Caroline Choi",
+          "Neil Band",
+          "Nick Rui",
+          "Sandra Yang",
+          "Zeyneb Kaya"
+        ],
+        "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with har",
+        "url": "http://arxiv.org/abs/2612.02437v1",
+        "pdf": "https://arxiv.org/pdf/2612.02437v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+        "authors": [
+          "Luis Leal"
+        ],
+        "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7",
+        "url": "http://arxiv.org/abs/2612.02436v1",
+        "pdf": "https://arxiv.org/pdf/2612.02436v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+        "authors": [
+          "Muzhao Tian",
+          "Anzhe Cheng",
+          "Zezi Zeng",
+          "Yifan Yang",
+          "Yan Li"
+        ],
+        "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, conve",
+        "url": "http://arxiv.org/abs/2612.02431v1",
+        "pdf": "https://arxiv.org/pdf/2612.02431v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+        "authors": [
+          "Xinye Li",
+          "Liuzhou Zhang",
+          "Te Sun",
+          "Shipeng Luo",
+          "Lingshuai Lin"
+        ],
+        "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, ref",
+        "url": "http://arxiv.org/abs/2612.02428v1",
+        "pdf": "https://arxiv.org/pdf/2612.02428v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+        "authors": [
+          "Devroop Kar",
+          "Ryan Vogt",
+          "Travis Desell"
+        ],
+        "summary": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuits whose parameters must be trained remains unclear. We study island topology in EXAQC, an asynchrono",
+        "url": "http://arxiv.org/abs/2612.02426v1",
+        "pdf": "https://arxiv.org/pdf/2612.02426v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+        "authors": [
+          "Prateek Humane",
+          "Supriyo Chakraborty",
+          "Atharv Naphade",
+          "Sabmit Sahu",
+          "Irina Rish"
+        ],
+        "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying ",
+        "url": "http://arxiv.org/abs/2612.02425v1",
+        "pdf": "https://arxiv.org/pdf/2612.02425v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+        "authors": [
+          "Xiaobo Chen",
+          "Yan Mo",
+          "Sihong He"
+        ],
+        "summary": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says",
+        "url": "http://arxiv.org/abs/2612.02421v1",
+        "pdf": "https://arxiv.org/pdf/2612.02421v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+        "authors": [
+          "Maciej Besta",
+          "Robert Gerstenberger",
+          "Iris Zoder",
+          "Konrad Patyński",
+          "Tommaso Kilian Sciolla"
+        ],
+        "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distilla",
+        "url": "http://arxiv.org/abs/2612.02409v1",
+        "pdf": "https://arxiv.org/pdf/2612.02409v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
+        "authors": [
+          "Weiwei Gu",
+          "Prabin Kumar Rath",
+          "Prabhath Adireddi",
+          "Kartikay Milind Pangaonkar",
+          "Anmol Gupta"
+        ],
+        "summary": "Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general population can control and teach novel skills to r",
+        "url": "http://arxiv.org/abs/2612.02385v1",
+        "pdf": "https://arxiv.org/pdf/2612.02385v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
+        "authors": [
+          "Lukas Mulzer",
+          "Tomás Arias-Vergara",
+          "Andreas Maier",
+          "Christian Bergler",
+          "Paula Andrea Pérez-Toro"
+        ],
+        "summary": "Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture description speech offers a low-cost, non-invasive window onto early cog",
+        "url": "http://arxiv.org/abs/2612.02381v1",
+        "pdf": "https://arxiv.org/pdf/2612.02381v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+        "authors": [
+          "Liang Yue",
+          "Eric A. Vance"
+        ],
+        "summary": "When twelve frontier models from three labs agree against MMLU's answer key, the key is wrong on all 63 of those questions that experts or published sources can settle. The 142 public reward models of 17 developers err so alike that they count as 2.6 independent ones. When thirteen graders, the huma",
+        "url": "http://arxiv.org/abs/2612.02380v1",
+        "pdf": "https://arxiv.org/pdf/2612.02380v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+        "authors": [
+          "Tarık Ege Bilsel",
+          "Ekin Şahin",
+          "Ender Enes Tan",
+          "Ece Elcin Oztekin",
+          "Paul Pu Liang"
+        ],
+        "summary": "Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthiness, which is called ",
+        "url": "http://arxiv.org/abs/2612.02376v1",
+        "pdf": "https://arxiv.org/pdf/2612.02376v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler",
+        "authors": [
+          "Yuhang He",
+          "Chenyu Wu",
+          "Boyu Pan",
+          "Xiao Zhang",
+          "Dingzhou Cai"
+        ],
+        "summary": "A cognitive map enables animals to recall past journeys, plan future routes, and imagine unexperienced paths. How a single neural circuit generates such diverse sequential experiences from learned knowledge remains a fundamental open question. We propose that a cognitive map defines a reference path",
+        "url": "http://arxiv.org/abs/2612.02373v1",
+        "pdf": "https://arxiv.org/pdf/2612.02373v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+        "authors": [
+          "Chenghao Yue",
+          "Yu Luo",
+          "Yuanlong Zhang"
+        ],
+        "summary": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but it can also add cost, remove global context, or induce a generic second-pass effect. Accuracy gains alo",
+        "url": "http://arxiv.org/abs/2612.02370v1",
+        "pdf": "https://arxiv.org/pdf/2612.02370v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+        "authors": [
+          "Jiashi Lin",
+          "Jianghan Shen",
+          "Chenyu Wang",
+          "Jie Huang",
+          "Yiling Zhou"
+        ],
+        "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-",
+        "url": "http://arxiv.org/abs/2612.02356v1",
+        "pdf": "https://arxiv.org/pdf/2612.02356v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training",
+        "authors": [
+          "Akshat Choube",
+          "Mohsen Sharifi Renani",
+          "Meysam Ghaffari",
+          "Junda Wang",
+          "Varun Mishra"
+        ],
+        "summary": "Autonomous post-training has the potential to reduce the manual effort required to adapt foundation models to specialized clinical tasks, but it must operate under practical deployment constraints common in healthcare, including restricted internet access, reliance on open-source tooling, fixed comp",
+        "url": "http://arxiv.org/abs/2612.02354v1",
+        "pdf": "https://arxiv.org/pdf/2612.02354v1",
+        "published": "2026-12-01",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+        "authors": [
+          "Ruixiang Zhang"
+        ],
+        "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL met",
+        "url": "http://arxiv.org/abs/2612.02448v1",
+        "pdf": "https://arxiv.org/pdf/2612.02448v1",
+        "published": "2026-12-01",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+        "authors": [
+          "Tinghan Ye",
+          "Pascal Van Hentenryck"
+        ],
+        "summary": "Predict-then-optimize maps a forecast to a decision, and the lowest prediction loss does not always yield the lowest decision cost. Much decision-relevant context arrives as text, such as news, customer reviews, and vulnerability reports. Embedding models and LLMs convert this text into features or ",
+        "url": "http://arxiv.org/abs/2612.02419v1",
+        "pdf": "https://arxiv.org/pdf/2612.02419v1",
+        "published": "2026-12-01",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+        "authors": [
+          "Felix Baastad Berg",
+          "Ulrik Unneberg"
+        ],
+        "summary": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writing each activation as a class centroid (the class mean) plus a within-class residual, then intervenin",
+        "url": "http://arxiv.org/abs/2612.02402v1",
+        "pdf": "https://arxiv.org/pdf/2612.02402v1",
+        "published": "2026-12-01",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Long-Term Risks of Risk-Based Allocation",
+        "authors": [
+          "Jivat Neet Kaur",
+          "Jane H. Lee",
+          "Manolis Zampetakis"
+        ],
+        "summary": "Algorithmic risk predictors are increasingly being used to inform resource allocation in healthcare and other high-stakes domains. Common in many such settings, the public decision maker delegates service provision to private organizations and compensates them according to each individual's predicte",
+        "url": "http://arxiv.org/abs/2612.02395v1",
+        "pdf": "https://arxiv.org/pdf/2612.02395v1",
+        "published": "2026-12-01",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
