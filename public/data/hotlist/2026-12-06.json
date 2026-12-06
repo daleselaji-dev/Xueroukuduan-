@@ -1,0 +1,605 @@
+{
+  "date": "2026-12-06",
+  "generated": "2026-12-06T09:59:02.130345",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "wrong-nebula/forma",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 10508,
+        "language": "Rust",
+        "url": "https://github.com/wrong-nebula/forma",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 2,
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 3949,
+        "language": "C++",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 3,
+        "name": "gamingwithhomie/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 3484,
+        "language": "HLSL",
+        "url": "https://github.com/gamingwithhomie/larp",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 4,
+        "name": "openai/mcpfs",
+        "description": "MCP Filesystem Tools",
+        "stars": 2108,
+        "language": "Rust",
+        "url": "https://github.com/openai/mcpfs",
+        "created": "2026-12-01"
+      },
+      {
+        "rank": 5,
+        "name": "luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "stars": 1668,
+        "language": "Python",
+        "url": "https://github.com/luka0x12/Lyra",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 6,
+        "name": "paipiange/uncensored-nsfw-ai-zh",
+        "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+        "stars": 1274,
+        "language": "HTML",
+        "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+        "created": "2026-12-01"
+      },
+      {
+        "rank": 7,
+        "name": "rinbayconra1977/mit-institute-free-ai-api",
+        "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+        "stars": 1273,
+        "language": null,
+        "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 8,
+        "name": "okimesem1983/blender-ai-mcp-addon",
+        "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
+        "stars": 1255,
+        "language": null,
+        "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 9,
+        "name": "Futureppo/fuck_baidunetdisk",
+        "description": "去你妈的限速，百度网盘不限速下载！",
+        "stars": 1221,
+        "language": "Go",
+        "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 10,
+        "name": "EchoStretch/kstuff-ng",
+        "description": "",
+        "stars": 1193,
+        "language": "C",
+        "url": "https://github.com/EchoStretch/kstuff-ng",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 11,
+        "name": "Wangdev0/ebti",
+        "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "stars": 1162,
+        "language": "TypeScript",
+        "url": "https://github.com/Wangdev0/ebti",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 12,
+        "name": "seeARMS/keystone",
+        "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+        "stars": 1126,
+        "language": "Python",
+        "url": "https://github.com/seeARMS/keystone",
+        "created": "2026-12-01"
+      },
+      {
+        "rank": 13,
+        "name": "MiniMax-AI/MiniMax-M4",
+        "description": "",
+        "stars": 1062,
+        "language": null,
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 14,
+        "name": "NebuSec/ArtexPot",
+        "description": "Honeypots that hack the hacking agent back",
+        "stars": 936,
+        "language": "Python",
+        "url": "https://github.com/NebuSec/ArtexPot",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 15,
+        "name": "antfu/img-auto-parallax",
+        "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+        "stars": 919,
+        "language": "TypeScript",
+        "url": "https://github.com/antfu/img-auto-parallax",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 16,
+        "name": "RX-003/g1-multiline-research",
+        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "stars": 891,
+        "language": "Python",
+        "url": "https://github.com/RX-003/g1-multiline-research",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 17,
+        "name": "finiteloop/truss",
+        "description": "Truss is a programming language designed for agent-written software",
+        "stars": 852,
+        "language": "Rust",
+        "url": "https://github.com/finiteloop/truss",
+        "created": "2026-11-30"
+      },
+      {
+        "rank": 18,
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+        "stars": 759,
+        "language": "Python",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 19,
+        "name": "GTA-Vl-Port-PC/.github",
+        "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
+        "stars": 713,
+        "language": null,
+        "url": "https://github.com/GTA-Vl-Port-PC/.github",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 20,
+        "name": "ibelick/skills",
+        "description": "Making things with agents.",
+        "stars": 705,
+        "language": "Markdown",
+        "url": "https://github.com/ibelick/skills",
+        "created": "2026-11-30"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Agentic Geometric Perception",
+        "authors": [
+          "Seokju Cho",
+          "Chan Hee Song",
+          "Abhishek Badki",
+          "Hang Su",
+          "Bowen Wen"
+        ],
+        "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observ",
+        "url": "http://arxiv.org/abs/2612.06322v1",
+        "pdf": "https://arxiv.org/pdf/2612.06322v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "authors": [
+          "Mian-Heng Shan",
+          "Cheng-De Fan",
+          "Cheng-Yu Yang",
+          "Cheng-Kuan Lin",
+          "Yu-Chee Tseng"
+        ],
+        "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level",
+        "url": "http://arxiv.org/abs/2612.06318v1",
+        "pdf": "https://arxiv.org/pdf/2612.06318v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "authors": [
+          "Jerry Xiong",
+          "Ying Shen",
+          "Ismini Lourentzou"
+        ],
+        "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fin",
+        "url": "http://arxiv.org/abs/2612.06312v1",
+        "pdf": "https://arxiv.org/pdf/2612.06312v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+        "authors": [
+          "Ziyao Shangguan",
+          "Ann Song",
+          "Tesca Fitzgerald"
+        ],
+        "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, ",
+        "url": "http://arxiv.org/abs/2612.06308v1",
+        "pdf": "https://arxiv.org/pdf/2612.06308v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+        "authors": [
+          "Florent Chiaroni",
+          "Ola Ahmad"
+        ],
+        "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level p",
+        "url": "http://arxiv.org/abs/2612.06304v1",
+        "pdf": "https://arxiv.org/pdf/2612.06304v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+        "authors": [
+          "Maya Vishnevsky",
+          "Shelly Golan",
+          "Guy Ohayon",
+          "Daniel Cohen-Or",
+          "Or Patashnik"
+        ],
+        "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a di",
+        "url": "http://arxiv.org/abs/2612.06302v1",
+        "pdf": "https://arxiv.org/pdf/2612.06302v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+        "authors": [
+          "Mingfei Chen",
+          "Amrita Mazumdar",
+          "Elie Aljalbout",
+          "Alperen Degirmenci",
+          "Shengze Wang"
+        ],
+        "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational",
+        "url": "http://arxiv.org/abs/2612.06297v1",
+        "pdf": "https://arxiv.org/pdf/2612.06297v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+        "authors": [
+          "Saman Motamed",
+          "Minghao Chen",
+          "Luc Van Gool",
+          "Iro Laina"
+        ],
+        "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happened was physically plausible. A person could answer such questions from a clip that shows only the obj",
+        "url": "http://arxiv.org/abs/2612.06293v1",
+        "pdf": "https://arxiv.org/pdf/2612.06293v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "FireAnt: Efficient on-device agentic phone control",
+        "authors": [
+          "Amir Jalalirad",
+          "Tribhuvanesh Orekondy",
+          "Aleix Torres-Camps",
+          "Alex Batlle Casellas",
+          "Aleksandr Ermolov"
+        ],
+        "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is no",
+        "url": "http://arxiv.org/abs/2612.06285v1",
+        "pdf": "https://arxiv.org/pdf/2612.06285v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+        "authors": [
+          "Kehlani Fay",
+          "Michael Tolley",
+          "Sha Yi",
+          "Xiaolong Wang"
+        ],
+        "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want a robot to do? We pre",
+        "url": "http://arxiv.org/abs/2612.06259v1",
+        "pdf": "https://arxiv.org/pdf/2612.06259v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification for LLMs",
+        "authors": [
+          "Mohit Singh Chauhan",
+          "Dylan Bouchard"
+        ],
+        "summary": "Uncertainty quantification (UQ) methods detect hallucinations by assigning each LLM response a confidence score based on its token probabilities, self-consistency among sampled responses, or the model's self-assessment. Regulation increasingly requires watermarking of LLM-generated text, which chang",
+        "url": "http://arxiv.org/abs/2612.06243v1",
+        "pdf": "https://arxiv.org/pdf/2612.06243v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+        "authors": [
+          "Mehrnaz Asadi",
+          "Parsa Razmara",
+          "Saba A. Farahani",
+          "S. Alireza Seyyed Mousavi",
+          "Hung Cao"
+        ],
+        "summary": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography ",
+        "url": "http://arxiv.org/abs/2612.06225v1",
+        "pdf": "https://arxiv.org/pdf/2612.06225v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+        "authors": [
+          "Andy Zeyi Liu",
+          "Haoran Sun",
+          "Yagiz Devre",
+          "Lukas Kuhn",
+          "Michael Li"
+        ],
+        "summary": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of ",
+        "url": "http://arxiv.org/abs/2612.06223v1",
+        "pdf": "https://arxiv.org/pdf/2612.06223v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "On the use and limitations of large language models in historical scholarship",
+        "authors": [
+          "Holle Meding",
+          "Aurel Daugs"
+        ],
+        "summary": "The integration of LLMs into historical research raises methodological and epistemological challenges. This analysis addresses five key issues: (1) hallucinations, (2) chrono-insensitivity, (3) informational presentism and Anglocentrism, (4) human alignment and content moderation, and (5) opacity. A",
+        "url": "http://arxiv.org/abs/2612.06215v1",
+        "pdf": "https://arxiv.org/pdf/2612.06215v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs",
+        "authors": [
+          "Haoning Xu",
+          "Zhaoqing Li",
+          "Shuang Liu",
+          "Huimeng Wang",
+          "Youjun Chen"
+        ],
+        "summary": "Speech language models encode a few seconds of audio as hundreds of acoustic tokens. Predicting several tokens in one forward pass can shorten synthesis, but inserting extra prediction positions during training leaves less room for real speech in each sequence. We introduce Mask-Driven Speech Multi-",
+        "url": "http://arxiv.org/abs/2612.06192v1",
+        "pdf": "https://arxiv.org/pdf/2612.06192v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems",
+        "authors": [
+          "Yossi Daniel",
+          "Hillel Kugler"
+        ],
+        "summary": "Two-dimensional (2D) polygonal tiling presents challenging optimization tasks due to the combinatorial explosion of valid arrangements. We introduce a mixed-integer second-order cone programming (MI-SOCP) framework that maps the continuous search space to a discrete lattice grid, producing initial a",
+        "url": "http://arxiv.org/abs/2612.06175v1",
+        "pdf": "https://arxiv.org/pdf/2612.06175v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests",
+        "authors": [
+          "Zainb Maged Arafa Zahran",
+          "Fatma Yousuf Mohamed Abu Al Wafa",
+          "Wafaa Mohamed Elsayed Ahmed",
+          "Mostafa Mohamed Mostafa Mohamed Elsayed",
+          "Timofey Sanko"
+        ],
+        "summary": "AI coding agents now open millions of pull requests (PRs) on GitHub, and their descriptions often contain emoji. If each agent uses emoji in its own way, emoji could act as a fingerprint that reveals which agent wrote a PR. However, many of these emoji come from templates: footers, title prefixes an",
+        "url": "http://arxiv.org/abs/2612.06172v1",
+        "pdf": "https://arxiv.org/pdf/2612.06172v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+        "authors": [
+          "Shaoliang Yang",
+          "Jun Wang"
+        ],
+        "summary": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone. A three-model council combined that verif",
+        "url": "http://arxiv.org/abs/2612.06170v1",
+        "pdf": "https://arxiv.org/pdf/2612.06170v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+        "authors": [
+          "Anja Surina",
+          "Thomas Foster",
+          "Louis Kirsch",
+          "Edward Hughes"
+        ],
+        "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attemp",
+        "url": "http://arxiv.org/abs/2612.06167v1",
+        "pdf": "https://arxiv.org/pdf/2612.06167v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+        "authors": [
+          "Zhihao Tang",
+          "Chao Li",
+          "Jun Zhao"
+        ],
+        "summary": "Formal medical verification encodes clinical guidelines into mathematical logic to audit care plans, yet traditional tools stalled under heavy coding burdens, manual record extraction, and opaque outputs. Conversely, multimodal and large language models (MLLMs and LLMs) excel at clinical text proces",
+        "url": "http://arxiv.org/abs/2612.06157v1",
+        "pdf": "https://arxiv.org/pdf/2612.06157v1",
+        "published": "2026-12-03",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Learning to Learn Experiential Knowledge",
+        "authors": [
+          "Tong Chen",
+          "Teng Xiao",
+          "Mohan Cao",
+          "Chuanyang Jin",
+          "Faeze Brahman"
+        ],
+        "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf",
+        "url": "http://arxiv.org/abs/2612.06319v1",
+        "pdf": "https://arxiv.org/pdf/2612.06319v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+        "authors": [
+          "Ruchit Rawal",
+          "Menglin Jia",
+          "Kaiyu Yue",
+          "Tom Goldstein"
+        ],
+        "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere ap",
+        "url": "http://arxiv.org/abs/2612.06311v1",
+        "pdf": "https://arxiv.org/pdf/2612.06311v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+        "authors": [
+          "Ryo Sakai",
+          "Kohei Suzuki"
+        ],
+        "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain",
+        "url": "http://arxiv.org/abs/2612.06309v1",
+        "pdf": "https://arxiv.org/pdf/2612.06309v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+        "authors": [
+          "Ryo Sakai",
+          "Yu Yamashiro"
+        ],
+        "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positiv",
+        "url": "http://arxiv.org/abs/2612.06305v1",
+        "pdf": "https://arxiv.org/pdf/2612.06305v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+        "authors": [
+          "Jaume Ivars Grimalt"
+        ],
+        "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with step 1/R, whic",
+        "url": "http://arxiv.org/abs/2612.06303v1",
+        "pdf": "https://arxiv.org/pdf/2612.06303v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+        "authors": [
+          "Jinbin Bai",
+          "Yuanzhi Zhu",
+          "Zheng Lu",
+          "Aosong Feng",
+          "Zijian Zhou"
+        ],
+        "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for vid",
+        "url": "http://arxiv.org/abs/2612.06298v1",
+        "pdf": "https://arxiv.org/pdf/2612.06298v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+        "authors": [
+          "Aditya Dutt",
+          "Rong Xue",
+          "Benjamin J Kolligs",
+          "Junjie Ye",
+          "Yuliang Guo"
+        ],
+        "summary": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during p",
+        "url": "http://arxiv.org/abs/2612.06289v1",
+        "pdf": "https://arxiv.org/pdf/2612.06289v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 28,
+        "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+        "authors": [
+          "Dimitra Maoutsa"
+        ],
+        "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statis",
+        "url": "http://arxiv.org/abs/2612.06281v1",
+        "pdf": "https://arxiv.org/pdf/2612.06281v1",
+        "published": "2026-12-03",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
