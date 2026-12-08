@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-08",
+  "generated": "2026-12-08T12:53:59.660548",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "wrong-nebula/sculta",
+        "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 13457,
+        "language": "Rust",
+        "url": "https://github.com/wrong-nebula/sculta",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 2,
+        "name": "larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 10724,
+        "language": "HLSL",
+        "url": "https://github.com/larpcity/larp",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 3,
+        "name": "mxhm11cr/WSM",
+        "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 5498,
+        "language": "C++",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 4,
+        "name": "HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 3235,
+        "language": "JavaScript",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 5,
+        "name": "MiniMax-AI/MFlashKV",
+        "description": "",
+        "stars": 2151,
+        "language": "C++",
+        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 6,
+        "name": "luka0x12/Lyra",
+        "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "stars": 1854,
+        "language": "Python",
+        "url": "https://github.com/luka0x12/Lyra",
+        "created": "2026-12-02"
+      },
+      {
+        "rank": 7,
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "stars": 1767,
+        "language": "JavaScript",
+        "url": "https://github.com/xikhar/pixelcore",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 8,
+        "name": "google-deepmind/formal-papers",
+        "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+        "stars": 1362,
+        "language": "Lean",
+        "url": "https://github.com/google-deepmind/formal-papers",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 9,
+        "name": "MiniMax-AI/MiniMax-M4",
+        "description": "",
+        "stars": 1217,
+        "language": null,
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 10,
+        "name": "atomsprout/vphone-windows",
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "stars": 1186,
+        "language": "PowerShell",
+        "url": "https://github.com/atomsprout/vphone-windows",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 11,
+        "name": "RX-003/g1-multiline-research",
+        "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+        "stars": 1152,
+        "language": "Python",
+        "url": "https://github.com/RX-003/g1-multiline-research",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 12,
+        "name": "datawhalechina/how-agentic",
+        "description": "📚 《从零开始设计智能体》",
+        "stars": 1109,
+        "language": "Python",
+        "url": "https://github.com/datawhalechina/how-agentic",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 13,
+        "name": "EL4CTEO/rust-blender-mcp",
+        "description": "Blender MCP, in Rust. 20x faster tool calls.",
+        "stars": 908,
+        "language": "Rust",
+        "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 14,
+        "name": "DimitriFourny/vibeOS",
+        "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "stars": 889,
+        "language": "Rust",
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 15,
+        "name": "sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "stars": 856,
+        "language": "Rust",
+        "url": "https://github.com/sai2fast/zword",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 16,
+        "name": "nvdriver/nvdriver-windows",
+        "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+        "stars": 842,
+        "language": "Rust",
+        "url": "https://github.com/nvdriver/nvdriver-windows",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 17,
+        "name": "sarvarbekabdupattoyev/dictator-win",
+        "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+        "stars": 818,
+        "language": "Python",
+        "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+        "created": "2026-12-03"
+      },
+      {
+        "rank": 18,
+        "name": "BilibiliSponsorBlock/plugin",
+        "description": "小电视空降助手（Re 复活版？）",
+        "stars": 728,
+        "language": "TypeScript",
+        "url": "https://github.com/BilibiliSponsorBlock/plugin",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 19,
+        "name": "liebridunin1973/meshmuse",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "stars": 722,
+        "language": null,
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 20,
+        "name": "VRonGitHub/RustCord",
+        "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+        "stars": 711,
+        "language": "Rust",
+        "url": "https://github.com/VRonGitHub/RustCord",
+        "created": "2026-12-02"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+        "authors": [
+          "Ananta R. Bhattarai",
+          "Helge Rhodin",
+          "Vladislav Golyanik",
+          "Kaede Shiohara"
+        ],
+        "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a",
+        "url": "http://arxiv.org/abs/2612.11716v1",
+        "pdf": "https://arxiv.org/pdf/2612.11716v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+        "authors": [
+          "Yujie Guo",
+          "Lingteng Qiu",
+          "Yihui Yang",
+          "Yudong Jin",
+          "Rui Peng"
+        ],
+        "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input",
+        "url": "http://arxiv.org/abs/2612.11717v1",
+        "pdf": "https://arxiv.org/pdf/2612.11717v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Action Decision Models for Computer Use",
+        "authors": [
+          "Zixian Ma",
+          "Piotr Teterwak",
+          "David An",
+          "Jiayuan Yan",
+          "Qijia He"
+        ],
+        "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing ac",
+        "url": "http://arxiv.org/abs/2612.11711v1",
+        "pdf": "https://arxiv.org/pdf/2612.11711v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+        "authors": [
+          "Shantanu Jaiswal",
+          "Mihir Prabhudesai",
+          "Nikash Bhardwaj",
+          "Zheyang Qin",
+          "Amir Zadeh"
+        ],
+        "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate",
+        "url": "http://arxiv.org/abs/2612.11710v1",
+        "pdf": "https://arxiv.org/pdf/2612.11710v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Data-Aware Inductive Miner (Extended Version)",
+        "authors": [
+          "Margarida Ferreira",
+          "Inês Lynce",
+          "Ruben Martins",
+          "Alessandro Gianola"
+        ],
+        "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process mod",
+        "url": "http://arxiv.org/abs/2612.11704v1",
+        "pdf": "https://arxiv.org/pdf/2612.11704v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+        "authors": [
+          "Liang Yue",
+          "Lekai Chen",
+          "Alvaro Velasquez",
+          "Eric A. Vance",
+          "Ashutosh Trivedi"
+        ],
+        "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (di",
+        "url": "http://arxiv.org/abs/2612.11691v1",
+        "pdf": "https://arxiv.org/pdf/2612.11691v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+        "authors": [
+          "Arjun Rao",
+          "Nishant Gopinath"
+        ],
+        "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when r",
+        "url": "http://arxiv.org/abs/2612.11688v1",
+        "pdf": "https://arxiv.org/pdf/2612.11688v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+        "authors": [
+          "Amir Aghdam",
+          "Shawn Bonk",
+          "Mahdi Alizadeh"
+        ],
+        "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL",
+        "url": "http://arxiv.org/abs/2612.11687v1",
+        "pdf": "https://arxiv.org/pdf/2612.11687v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+        "authors": [
+          "Surbhi Goel",
+          "Meena Jagadeesan",
+          "Michael Kearns",
+          "Sophia Pi",
+          "Aaron Roth"
+        ],
+        "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we ",
+        "url": "http://arxiv.org/abs/2612.11677v1",
+        "pdf": "https://arxiv.org/pdf/2612.11677v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+        "authors": [
+          "Omer Haq"
+        ],
+        "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We ",
+        "url": "http://arxiv.org/abs/2612.11675v1",
+        "pdf": "https://arxiv.org/pdf/2612.11675v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+        "authors": [
+          "Olivier Gandouet",
+          "Paul Kelendji",
+          "Armelle Jezequel",
+          "Philip Gendreau",
+          "Yuriy Bodjov"
+        ],
+        "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, ",
+        "url": "http://arxiv.org/abs/2612.11667v1",
+        "pdf": "https://arxiv.org/pdf/2612.11667v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+        "authors": [
+          "Weikang Li",
+          "Qi Ye",
+          "Dong-Ling Deng"
+        ],
+        "summary": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence threaten this separation. Whether constant-depth local sources under fixed-rate independent depolarizati",
+        "url": "http://arxiv.org/abs/2612.11662v1",
+        "pdf": "https://arxiv.org/pdf/2612.11662v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+        "authors": [
+          "Ningzhi Tang",
+          "Runxiang Cheng",
+          "Alan Ross",
+          "Andrew Macvean",
+          "Tao Dong"
+        ],
+        "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for this is well explored, the interaction design of deploying such pipelines to users remains under-examin",
+        "url": "http://arxiv.org/abs/2612.11660v1",
+        "pdf": "https://arxiv.org/pdf/2612.11660v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+        "authors": [
+          "Mubashir Ali Jamali",
+          "Danish Mahdi"
+        ],
+        "summary": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to fr",
+        "url": "http://arxiv.org/abs/2612.11651v1",
+        "pdf": "https://arxiv.org/pdf/2612.11651v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+        "authors": [
+          "Jinyuan Zhang"
+        ],
+        "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or d",
+        "url": "http://arxiv.org/abs/2612.11646v1",
+        "pdf": "https://arxiv.org/pdf/2612.11646v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+        "authors": [
+          "Alexander Möllers",
+          "Marvin Sextro",
+          "Cornelius Böhm",
+          "Ari Angelo",
+          "Christina Embacher"
+        ],
+        "summary": "H&E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, qu",
+        "url": "http://arxiv.org/abs/2612.11642v1",
+        "pdf": "https://arxiv.org/pdf/2612.11642v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "The Trace of a Lucky Answer: Measuring Confidence on Chain-Following Tasks",
+        "authors": [
+          "Litao Hu",
+          "Yutong Tang"
+        ],
+        "summary": "A confidence gate uses a model's first answer to decide whether to spend more computation. We ask what confidence can know about answers that stay the same when the fact deciding them changes. In prompts that list chains of records, editing the value at the end of the queried chain reverses the corr",
+        "url": "http://arxiv.org/abs/2612.11641v1",
+        "pdf": "https://arxiv.org/pdf/2612.11641v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity",
+        "authors": [
+          "Sanjana Ramprasad",
+          "Pranav Mani",
+          "Chenhao Tan",
+          "Byron C. Wallace",
+          "Elisa Ferracane"
+        ],
+        "summary": "Prior work on evaluating factuality in summarization has largely treated hallucinations as binary property, where content is either supported by the reference or it is not. However, modern LLMs increasingly generate summaries that go beyond the literal source, including inferences and implicatures t",
+        "url": "http://arxiv.org/abs/2612.11636v1",
+        "pdf": "https://arxiv.org/pdf/2612.11636v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "R-HDLO: Routing Hoses and Tubing Using Learned Predictive Dynamics for Hollow Deformable Linear Objects",
+        "authors": [
+          "Uksang Yoo",
+          "Shamak Gowda",
+          "Nikhil Jain",
+          "Daehwa Kim",
+          "Shutong Jin"
+        ],
+        "summary": "Routing hoses and tubing requires predicting dynamics for hollow deformable linear objects (HDLOs) that are difficult to capture reliably with any single simulator. We present R-HDLO, a framework for goal-conditioned hose routing that learns predictive dynamics across heterogeneous physics formulati",
+        "url": "http://arxiv.org/abs/2612.11634v1",
+        "pdf": "https://arxiv.org/pdf/2612.11634v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Value Suppression Is Not Evidence of Deletion: Auditing Offline RL Unlearning Against Retained-Data Retraining",
+        "authors": [
+          "Mohammad Jaminur Islam",
+          "Saminur Islam"
+        ],
+        "summary": "Offline reinforcement learning trains an agent from a fixed record of past experience. When part of that record must later be deleted, the target is the agent that retraining on the remaining data alone would produce. Retraining is expensive, so recent unlearning methods adjust the existing agent in",
+        "url": "http://arxiv.org/abs/2612.11626v1",
+        "pdf": "https://arxiv.org/pdf/2612.11626v1",
+        "published": "2026-12-07",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+        "authors": [
+          "Md Nabi Newaz Khan",
+          "Yu Bi"
+        ],
+        "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surro",
+        "url": "http://arxiv.org/abs/2612.11681v1",
+        "pdf": "https://arxiv.org/pdf/2612.11681v1",
+        "published": "2026-12-07",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+        "authors": [
+          "Pedro Chumpitaz-Flores",
+          "Oscar Miranda"
+        ],
+        "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We co",
+        "url": "http://arxiv.org/abs/2612.11676v1",
+        "pdf": "https://arxiv.org/pdf/2612.11676v1",
+        "published": "2026-12-07",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+        "authors": [
+          "Liam Kenji Bray",
+          "Paxton Tran"
+        ],
+        "summary": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordination of Explorers for Lost-person search In Under-canopy Missions) makes it for a team of GPS-denie",
+        "url": "http://arxiv.org/abs/2612.11671v1",
+        "pdf": "https://arxiv.org/pdf/2612.11671v1",
+        "published": "2026-12-07",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+        "authors": [
+          "Jayanth Shreekumar",
+          "Sabine Brunswicker"
+        ],
+        "summary": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relatio",
+        "url": "http://arxiv.org/abs/2612.11664v1",
+        "pdf": "https://arxiv.org/pdf/2612.11664v1",
+        "published": "2026-12-07",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
+        "authors": [
+          "Alexandre Caro",
+          "Spiros Georgakopoulos",
+          "Sotiris Tasoulis",
+          "Vassilis Plagianakos"
+        ],
+        "summary": "Knowing when to stop the training of a neural network is an important problem in deep learning. Most early stopping methods use only loss-related metrics for the optimal stopping of a neural network. We introduce the Gap Rule, a topologically-grounded early stopping criterion for neural network trai",
+        "url": "http://arxiv.org/abs/2612.11657v1",
+        "pdf": "https://arxiv.org/pdf/2612.11657v1",
+        "published": "2026-12-07",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
