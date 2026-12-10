@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-10",
+  "generated": "2026-12-10T16:28:54.751829",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "larpcity/larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "stars": 15369,
+        "language": "HLSL",
+        "url": "https://github.com/larpcity/larp",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 2,
+        "name": "HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 5668,
+        "language": "JavaScript",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 3,
+        "name": "RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4154,
+        "language": "Python",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "created": "2026-12-08"
+      },
+      {
+        "rank": 4,
+        "name": "tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 4119,
+        "language": "C++",
+        "url": "https://github.com/tiann/iDroid",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 5,
+        "name": "Covex-Code/covex-neuron",
+        "description": "",
+        "stars": 2853,
+        "language": "Python",
+        "url": "https://github.com/Covex-Code/covex-neuron",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 6,
+        "name": "MiniMax-AI/MFlashKV",
+        "description": "",
+        "stars": 2823,
+        "language": "C++",
+        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 7,
+        "name": "51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 2423,
+        "language": "Python",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 8,
+        "name": "xikhar/pixelcore",
+        "description": "An Agent Skill for making pixel art games and animations",
+        "stars": 2376,
+        "language": "JavaScript",
+        "url": "https://github.com/xikhar/pixelcore",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 9,
+        "name": "sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "stars": 2052,
+        "language": "Rust",
+        "url": "https://github.com/sai2fast/zword",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 10,
+        "name": "QwinkleTee/fastsh",
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "stars": 1824,
+        "language": "Rust",
+        "url": "https://github.com/QwinkleTee/fastsh",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 11,
+        "name": "atomsprout/vphone-windows",
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "stars": 1730,
+        "language": "Swift",
+        "url": "https://github.com/atomsprout/vphone-windows",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 12,
+        "name": "google-deepmind/formal-papers",
+        "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+        "stars": 1501,
+        "language": "Lean",
+        "url": "https://github.com/google-deepmind/formal-papers",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 13,
+        "name": "datawhalechina/how-agentic",
+        "description": "📚 《从零开始设计智能体》",
+        "stars": 1480,
+        "language": "Python",
+        "url": "https://github.com/datawhalechina/how-agentic",
+        "created": "2026-12-04"
+      },
+      {
+        "rank": 14,
+        "name": "liebridunin1973/meshmuse",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "stars": 1425,
+        "language": null,
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 15,
+        "name": "Misakago/langcore-live2d-studio",
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "stars": 1386,
+        "language": "TypeScript",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 16,
+        "name": "shengshu-ai/Vidu-S3",
+        "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+        "stars": 1200,
+        "language": "Python",
+        "url": "https://github.com/shengshu-ai/Vidu-S3",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 17,
+        "name": "Aditya1404Sal/wasmdroid",
+        "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+        "stars": 1101,
+        "language": "JavaScript",
+        "url": "https://github.com/Aditya1404Sal/wasmdroid",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 18,
+        "name": "BilibiliSponsorBlock/plugin",
+        "description": "小电视空降助手（Re 复活版？）",
+        "stars": 1095,
+        "language": "TypeScript",
+        "url": "https://github.com/BilibiliSponsorBlock/plugin",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 19,
+        "name": "facebookresearch/universal-brain",
+        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+        "stars": 994,
+        "language": "Jupyter Notebook",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 20,
+        "name": "DimitriFourny/vibeOS",
+        "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+        "stars": 989,
+        "language": "Rust",
+        "url": "https://github.com/DimitriFourny/vibeOS",
+        "created": "2026-12-04"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+        "authors": [
+          "Yunjae Won",
+          "Hyeonbin Hwang",
+          "Minjoon Seo",
+          "Seong Joon Oh"
+        ],
+        "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b",
+        "url": "http://arxiv.org/abs/2612.15491v1",
+        "pdf": "https://arxiv.org/pdf/2612.15491v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "On the science of autonomous research and discovery I",
+        "authors": [
+          "Tianze Jiang",
+          "Dayal Singh Kalra",
+          "Dhruva Karkada",
+          "Ethan Lake",
+          "Noam Levi"
+        ],
+        "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent",
+        "url": "http://arxiv.org/abs/2612.15488v1",
+        "pdf": "https://arxiv.org/pdf/2612.15488v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+        "authors": [
+          "Congrong Xu",
+          "Siyuan Bian",
+          "Jun Gao"
+        ],
+        "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit ",
+        "url": "http://arxiv.org/abs/2612.15487v1",
+        "pdf": "https://arxiv.org/pdf/2612.15487v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+        "authors": [
+          "Nidhal Jegham",
+          "Chan Young Koh",
+          "Boris Gamazaychikov",
+          "Sasha Luccioni"
+        ],
+        "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard d",
+        "url": "http://arxiv.org/abs/2612.15475v1",
+        "pdf": "https://arxiv.org/pdf/2612.15475v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+        "authors": [
+          "Hongzhou Lin",
+          "Mikhail Belkin"
+        ],
+        "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean co",
+        "url": "http://arxiv.org/abs/2612.15466v1",
+        "pdf": "https://arxiv.org/pdf/2612.15466v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+        "authors": [
+          "Weibo Gao",
+          "Xingyu Wu",
+          "Kay Chen Tan"
+        ],
+        "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remai",
+        "url": "http://arxiv.org/abs/2612.15448v1",
+        "pdf": "https://arxiv.org/pdf/2612.15448v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+        "authors": [
+          "Yuxiao Qu",
+          "David Acuna",
+          "Jan Kautz",
+          "Ruslan Salakhutdinov",
+          "Aviral Kumar"
+        ],
+        "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi",
+        "url": "http://arxiv.org/abs/2612.15445v1",
+        "pdf": "https://arxiv.org/pdf/2612.15445v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+        "authors": [
+          "Ethan Young",
+          "Guido Montúfar",
+          "Rishi Sonthalia"
+        ],
+        "summary": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance has an anisotropic, possibly ill-conditioned bulk plus a rank-one spike. Replacing the activation by ",
+        "url": "http://arxiv.org/abs/2612.15423v1",
+        "pdf": "https://arxiv.org/pdf/2612.15423v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+        "authors": [
+          "Madhu Sudhan Rao Beesetty",
+          "Surbhi Sharma",
+          "Deepa Batlahalli Shivanna"
+        ],
+        "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar i",
+        "url": "http://arxiv.org/abs/2612.15419v1",
+        "pdf": "https://arxiv.org/pdf/2612.15419v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+        "authors": [
+          "Sourish Dey"
+        ],
+        "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical",
+        "url": "http://arxiv.org/abs/2612.15411v1",
+        "pdf": "https://arxiv.org/pdf/2612.15411v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+        "authors": [
+          "Luis Vasquez-Reina"
+        ],
+        "summary": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model i",
+        "url": "http://arxiv.org/abs/2612.15396v1",
+        "pdf": "https://arxiv.org/pdf/2612.15396v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+        "authors": [
+          "Avinash Goutham Aluguvelly"
+        ],
+        "summary": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma,",
+        "url": "http://arxiv.org/abs/2612.15395v1",
+        "pdf": "https://arxiv.org/pdf/2612.15395v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+        "authors": [
+          "Mohammed Ayalew Belay",
+          "Amirshayan Haghipour"
+        ],
+        "summary": "Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype traces a trajectory through the embedding space, and we observe that these trajectories wander rath",
+        "url": "http://arxiv.org/abs/2612.15391v1",
+        "pdf": "https://arxiv.org/pdf/2612.15391v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+        "authors": [
+          "Shiwali Mohan",
+          "Nate Derbinsky"
+        ],
+        "summary": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI",
+        "url": "http://arxiv.org/abs/2612.15388v1",
+        "pdf": "https://arxiv.org/pdf/2612.15388v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+        "authors": [
+          "Yash Sukhdeve",
+          "Ajan Ahmed",
+          "Masudul H. Imtiaz"
+        ],
+        "summary": "Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, bu",
+        "url": "http://arxiv.org/abs/2612.15384v1",
+        "pdf": "https://arxiv.org/pdf/2612.15384v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+        "authors": [
+          "Swastik Bhattacharya",
+          "Dipali Jain",
+          "Amisha Srivastava",
+          "Shamik Kundu",
+          "Sanjay Das"
+        ],
+        "summary": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memo",
+        "url": "http://arxiv.org/abs/2612.15379v1",
+        "pdf": "https://arxiv.org/pdf/2612.15379v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+        "authors": [
+          "Di Zhu",
+          "Zihan Chen",
+          "Lei Nico Zheng"
+        ],
+        "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer label",
+        "url": "http://arxiv.org/abs/2612.15369v1",
+        "pdf": "https://arxiv.org/pdf/2612.15369v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+        "authors": [
+          "Jinhao Chen",
+          "Xinyu Li",
+          "Qinyi Jiang",
+          "Tianyu Wo"
+        ],
+        "summary": "Long-horizon agents must decide what to retain before they know which parts of an evolving trajectory will matter. Existing long-context and memory evaluations often reveal the query during evidence selection or score only the final outcome, making it difficult to distinguish state unavailability, f",
+        "url": "http://arxiv.org/abs/2612.15367v1",
+        "pdf": "https://arxiv.org/pdf/2612.15367v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+        "authors": [
+          "Renugadevi N",
+          "Vignesh Kumar Kembu",
+          "Antonino Nocera",
+          "Mitul Bhavesh Sheth",
+          "Vinod P"
+        ],
+        "summary": "Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or ass",
+        "url": "http://arxiv.org/abs/2612.15364v1",
+        "pdf": "https://arxiv.org/pdf/2612.15364v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+        "authors": [
+          "Giovanni S. Franco",
+          "Felipe Mahlow",
+          "Rafael Simões do Carmo",
+          "Pedro M. Prado",
+          "Renato Dias de Souza"
+        ],
+        "summary": "Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixe",
+        "url": "http://arxiv.org/abs/2612.15362v1",
+        "pdf": "https://arxiv.org/pdf/2612.15362v1",
+        "published": "2026-12-09",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+        "authors": [
+          "Xvyuan Liu",
+          "Honglin Zhang",
+          "Zhiheng Zheng",
+          "Zhaolu Wang",
+          "Zhuohang Li"
+        ],
+        "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing tra",
+        "url": "http://arxiv.org/abs/2612.15470v1",
+        "pdf": "https://arxiv.org/pdf/2612.15470v1",
+        "published": "2026-12-09",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+        "authors": [
+          "Yongjun He",
+          "Boran Han",
+          "Annan Yu",
+          "Yu Huang",
+          "Xiyuan Zhang"
+        ],
+        "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount o",
+        "url": "http://arxiv.org/abs/2612.15467v1",
+        "pdf": "https://arxiv.org/pdf/2612.15467v1",
+        "published": "2026-12-09",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+        "authors": [
+          "Md Mizanur Rahaman Nayan",
+          "Azad J Naeemi"
+        ],
+        "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search en",
+        "url": "http://arxiv.org/abs/2612.15449v1",
+        "pdf": "https://arxiv.org/pdf/2612.15449v1",
+        "published": "2026-12-09",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Can Language Models Learn from Failures Alone at Test Time?",
+        "authors": [
+          "Songtao Wang",
+          "Quang Hieu Pham",
+          "Xi Ye"
+        ],
+        "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with ",
+        "url": "http://arxiv.org/abs/2612.15433v1",
+        "pdf": "https://arxiv.org/pdf/2612.15433v1",
+        "published": "2026-12-09",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+        "authors": [
+          "Yong-Hyun Park",
+          "Guande He",
+          "Jiatao Gu",
+          "Xun Huang"
+        ],
+        "summary": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate",
+        "url": "http://arxiv.org/abs/2612.15428v1",
+        "pdf": "https://arxiv.org/pdf/2612.15428v1",
+        "published": "2026-12-09",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
