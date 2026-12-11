@@ -1,0 +1,583 @@
+{
+  "date": "2026-12-11",
+  "generated": "2026-12-11T17:44:29.744467",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "larpcity/larp",
+        "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+        "stars": 15986,
+        "language": "HLSL",
+        "url": "https://github.com/larpcity/larp",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 2,
+        "name": "tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 7535,
+        "language": "C++",
+        "url": "https://github.com/tiann/iDroid",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 3,
+        "name": "HKUDS/Game-Anything",
+        "description": "Game-Anything: Play Games. Learn Anything",
+        "stars": 6176,
+        "language": "JavaScript",
+        "url": "https://github.com/HKUDS/Game-Anything",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 4,
+        "name": "51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 4413,
+        "language": "Python",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 5,
+        "name": "RitOnchain/awesome-claude-trading",
+        "description": "Curated list of awesome Claude trading resources.",
+        "stars": 4326,
+        "language": "Python",
+        "url": "https://github.com/RitOnchain/awesome-claude-trading",
+        "created": "2026-12-08"
+      },
+      {
+        "rank": 6,
+        "name": "51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 3351,
+        "language": "Python",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 7,
+        "name": "Covex-Code/covex-neuron",
+        "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+        "stars": 3342,
+        "language": "Python",
+        "url": "https://github.com/Covex-Code/covex-neuron",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 8,
+        "name": "MiniMax-AI/MFlashKV",
+        "description": "",
+        "stars": 2981,
+        "language": "C++",
+        "url": "https://github.com/MiniMax-AI/MFlashKV",
+        "created": "2026-12-05"
+      },
+      {
+        "rank": 9,
+        "name": "skuza-oss/vodka",
+        "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+        "stars": 2971,
+        "language": "HLSL",
+        "url": "https://github.com/skuza-oss/vodka",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 10,
+        "name": "Misakago/langcore-live2d-studio",
+        "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "stars": 2551,
+        "language": "TypeScript",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 11,
+        "name": "sai2fast/zword",
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "stars": 2472,
+        "language": "Rust",
+        "url": "https://github.com/sai2fast/zword",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 12,
+        "name": "QwenLM/Qwen-SVG",
+        "description": "",
+        "stars": 2463,
+        "language": null,
+        "url": "https://github.com/QwenLM/Qwen-SVG",
+        "created": "2026-12-08"
+      },
+      {
+        "rank": 13,
+        "name": "QwinkleTee/fastsh",
+        "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+        "stars": 1974,
+        "language": "Rust",
+        "url": "https://github.com/QwinkleTee/fastsh",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 14,
+        "name": "atomsprout/vphone-windows",
+        "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+        "stars": 1962,
+        "language": "Swift",
+        "url": "https://github.com/atomsprout/vphone-windows",
+        "created": "2026-12-06"
+      },
+      {
+        "rank": 15,
+        "name": "RitOnchain/awesome-free-ai-apis",
+        "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+        "stars": 1697,
+        "language": "Python",
+        "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 16,
+        "name": "anshpay/simbox",
+        "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+        "stars": 1692,
+        "language": "Python",
+        "url": "https://github.com/anshpay/simbox",
+        "created": "2026-12-08"
+      },
+      {
+        "rank": 17,
+        "name": "liebridunin1973/meshmuse",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "stars": 1434,
+        "language": null,
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 18,
+        "name": "shengshu-ai/Vidu-S3",
+        "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+        "stars": 1400,
+        "language": "Python",
+        "url": "https://github.com/shengshu-ai/Vidu-S3",
+        "created": "2026-12-07"
+      },
+      {
+        "rank": 19,
+        "name": "anomalyco/tear",
+        "description": "Deterministic simulation and model-based testing. Verify your code.",
+        "stars": 1396,
+        "language": "TypeScript",
+        "url": "https://github.com/anomalyco/tear",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 20,
+        "name": "facebookresearch/universal-brain",
+        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+        "stars": 1337,
+        "language": "Jupyter Notebook",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "created": "2026-12-09"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "authors": [
+          "Kartik Narayan",
+          "Tian Cao",
+          "Zhen Yang",
+          "Peng Zhou",
+          "Vishal M. Patel"
+        ],
+        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re",
+        "url": "http://arxiv.org/abs/2612.17347v1",
+        "pdf": "https://arxiv.org/pdf/2612.17347v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "authors": [
+          "Cheng-De Fan",
+          "Mian-Heng Shan",
+          "Ming-Lun Lee",
+          "Kun-Ru Wu",
+          "Yu-Chee Tseng"
+        ],
+        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v",
+        "url": "http://arxiv.org/abs/2612.17336v1",
+        "pdf": "https://arxiv.org/pdf/2612.17336v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "authors": [
+          "Jiacheng Zhu",
+          "Yuxiang Wei",
+          "Fred Zhang",
+          "Kilian Lieret",
+          "John Yang"
+        ],
+        "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-F",
+        "url": "http://arxiv.org/abs/2612.17333v1",
+        "pdf": "https://arxiv.org/pdf/2612.17333v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+        "authors": [
+          "Nataliya Kosmyna",
+          "Eugene Hauptmann",
+          "Diane Balallo",
+          "Pattie Maes"
+        ],
+        "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, an",
+        "url": "http://arxiv.org/abs/2612.17326v1",
+        "pdf": "https://arxiv.org/pdf/2612.17326v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+        "authors": [
+          "Jieneng Chen",
+          "Ruihong Shen",
+          "Chengxin Qian",
+          "Evans Han",
+          "Haowen Zhou"
+        ],
+        "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills wh",
+        "url": "http://arxiv.org/abs/2612.17324v1",
+        "pdf": "https://arxiv.org/pdf/2612.17324v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+        "authors": [
+          "Yulun Zhang",
+          "Ren-jian Wang",
+          "Zixiang Jiang",
+          "Haopu Shang",
+          "Shishen Lin"
+        ],
+        "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.",
+        "url": "http://arxiv.org/abs/2612.17322v1",
+        "pdf": "https://arxiv.org/pdf/2612.17322v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+        "authors": [
+          "Tommaso Green",
+          "Ava Batchkala",
+          "Henry Conklin",
+          "Seraphina Goldfarb-Tarrant"
+        ],
+        "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such",
+        "url": "http://arxiv.org/abs/2612.17319v1",
+        "pdf": "https://arxiv.org/pdf/2612.17319v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+        "authors": [
+          "Soham Lahiri",
+          "Bikash Santra"
+        ],
+        "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. ",
+        "url": "http://arxiv.org/abs/2612.17312v1",
+        "pdf": "https://arxiv.org/pdf/2612.17312v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+        "authors": [
+          "Augusto Camargo"
+        ],
+        "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them.",
+        "url": "http://arxiv.org/abs/2612.17306v1",
+        "pdf": "https://arxiv.org/pdf/2612.17306v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+        "authors": [
+          "Qianqi Yan",
+          "Jinru Han",
+          "Kaizhi Zheng",
+          "Yuhang Gan",
+          "Xin Eric Wang"
+        ],
+        "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the ability to draw it. We ",
+        "url": "http://arxiv.org/abs/2612.17285v1",
+        "pdf": "https://arxiv.org/pdf/2612.17285v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+        "authors": [
+          "Jessica Bader",
+          "Mateusz Pach",
+          "Serge Belongie",
+          "Bartosz Zieliński",
+          "Dawid Rymarczyk"
+        ],
+        "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the",
+        "url": "http://arxiv.org/abs/2612.17284v1",
+        "pdf": "https://arxiv.org/pdf/2612.17284v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+        "authors": [
+          "Qianqi Yan",
+          "Richard Y. Chen",
+          "Chi Zhang",
+          "Daniel Cociorva",
+          "Xin Eric Wang"
+        ],
+        "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in the generative era requires twins: a forged page that differs from a genuine page",
+        "url": "http://arxiv.org/abs/2612.17277v1",
+        "pdf": "https://arxiv.org/pdf/2612.17277v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Intervened partial replay for multi-turn agent trajectory repair",
+        "authors": [
+          "Hanav Modasiya",
+          "R. Patrick Xian",
+          "Ahmed Alaa",
+          "Reza Abbasi-Asl"
+        ],
+        "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long h",
+        "url": "http://arxiv.org/abs/2612.17271v1",
+        "pdf": "https://arxiv.org/pdf/2612.17271v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Learning Acoustic Scene Decomposition",
+        "authors": [
+          "Yiduo Hao",
+          "Zitong Lan",
+          "Mingmin Zhao"
+        ],
+        "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing on RIR estimation, audi",
+        "url": "http://arxiv.org/abs/2612.17263v1",
+        "pdf": "https://arxiv.org/pdf/2612.17263v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+        "authors": [
+          "Md. Ajwad Hossain"
+        ],
+        "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational encoders: XLM-RoBERTa for English and MuRIL for Tulu. To address the severe class i",
+        "url": "http://arxiv.org/abs/2612.17253v1",
+        "pdf": "https://arxiv.org/pdf/2612.17253v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+        "authors": [
+          "Yi-Chia Chen",
+          "Kha Vu Chan",
+          "Manh Nguyen",
+          "Geremie Yeo",
+          "Jacob Morrison"
+        ],
+        "summary": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assess",
+        "url": "http://arxiv.org/abs/2612.17241v1",
+        "pdf": "https://arxiv.org/pdf/2612.17241v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Finite Characterizability of $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ Ontologies",
+        "authors": [
+          "Maurice Funk",
+          "Simon Hosemann",
+          "Carsten Lutz"
+        ],
+        "summary": "We study finite characterizations of ontologies formulated in the description logics $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ in terms of positive and negative examples. We consider examples in the form of finite interpretations and finite pointed interpretations, the latter exhibiti",
+        "url": "http://arxiv.org/abs/2612.17234v1",
+        "pdf": "https://arxiv.org/pdf/2612.17234v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
+        "authors": [
+          "Akshat Pandey",
+          "Aryan Jain",
+          "Sarwari Mallela",
+          "Mohith Kotiya"
+        ],
+        "summary": "Tool-calling agents let language models act through external APIs and are now used in many assistants and automation pipelines. Existing works improve tool planning by adding a large reviewer model that checks every provisional call, or by structuring the problem with graphs and search-based methods",
+        "url": "http://arxiv.org/abs/2612.17231v1",
+        "pdf": "https://arxiv.org/pdf/2612.17231v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Weight Space Misfolding",
+        "authors": [
+          "Chris von Csefalvay",
+          "Pranav Doma",
+          "Achyuthan Unni Krishnan",
+          "Tamas Foldi"
+        ],
+        "summary": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it",
+        "url": "http://arxiv.org/abs/2612.17230v1",
+        "pdf": "https://arxiv.org/pdf/2612.17230v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+        "authors": [
+          "Yueli He",
+          "Haotai Weng",
+          "Aavyan Kapoor",
+          "Eugene Wu",
+          "Nairen Cao"
+        ],
+        "summary": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows.\n  AgentOpt is a framework-agnostic software package for evaluating and selec",
+        "url": "http://arxiv.org/abs/2612.17228v1",
+        "pdf": "https://arxiv.org/pdf/2612.17228v1",
+        "published": "2026-12-10",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "authors": [
+          "Md Haider Zama",
+          "David Romero",
+          "Salman Khan",
+          "Ivan Laptev",
+          "Fabio Pizzati"
+        ],
+        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physic",
+        "url": "http://arxiv.org/abs/2612.17344v1",
+        "pdf": "https://arxiv.org/pdf/2612.17344v1",
+        "published": "2026-12-10",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+        "authors": [
+          "Alejandro J. Garza",
+          "Duccio Malinverni",
+          "Nidhin Thomas",
+          "Franco Pellegrini",
+          "Debojyoti Das"
+        ],
+        "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers",
+        "url": "http://arxiv.org/abs/2612.17340v1",
+        "pdf": "https://arxiv.org/pdf/2612.17340v1",
+        "published": "2026-12-10",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "A reliable AI-powered Kaplan-Meier estimator",
+        "authors": [
+          "Rebecca Farina",
+          "Allen Goodman",
+          "Nikita Makarov",
+          "Clara Fannjiang"
+        ],
+        "summary": "A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patien",
+        "url": "http://arxiv.org/abs/2612.17321v1",
+        "pdf": "https://arxiv.org/pdf/2612.17321v1",
+        "published": "2026-12-10",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+        "authors": [
+          "Axel Huebl",
+          "Chad E. Mitchell"
+        ],
+        "summary": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implemen",
+        "url": "http://arxiv.org/abs/2612.17314v1",
+        "pdf": "https://arxiv.org/pdf/2612.17314v1",
+        "published": "2026-12-10",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Random Splits Overstate Knowledge Tracing",
+        "authors": [
+          "Haiwei Yu"
+        ],
+        "summary": "Knowledge tracing (KT) models predict whether a learner will answer the next question correctly. Public KT benchmarks, including the widely used pyKT protocol, assign whole learners at random to training and test sets, so a model is trained on other learners' interactions that happen later in calend",
+        "url": "http://arxiv.org/abs/2612.17303v1",
+        "pdf": "https://arxiv.org/pdf/2612.17303v1",
+        "published": "2026-12-10",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+        "authors": [
+          "Artavazd Maranjyan",
+          "Philip Zmushko",
+          "Dan Alistarh",
+          "Volkan Cevher"
+        ],
+        "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality",
+        "url": "http://arxiv.org/abs/2612.17260v1",
+        "pdf": "https://arxiv.org/pdf/2612.17260v1",
+        "published": "2026-12-10",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
