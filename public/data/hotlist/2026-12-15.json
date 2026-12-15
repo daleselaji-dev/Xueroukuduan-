@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-15",
+  "generated": "2026-12-15T21:18:08.287600",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "tiann/iDroid",
+        "description": "Open an app. You're in iOS.",
+        "stars": 13899,
+        "language": "C++",
+        "url": "https://github.com/tiann/iDroid",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 2,
+        "name": "51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 6982,
+        "language": "Python",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 3,
+        "name": "walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 5657,
+        "language": "Python",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "created": "2026-12-15"
+      },
+      {
+        "rank": 4,
+        "name": "51bodila/quant-trading-math",
+        "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+        "stars": 3980,
+        "language": "Python",
+        "url": "https://github.com/51bodila/quant-trading-math",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 5,
+        "name": "Misakago/langcore-live2d-studio",
+        "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+        "stars": 3429,
+        "language": "TypeScript",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 6,
+        "name": "RitOnchain/awesome-free-ai-apis",
+        "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+        "stars": 2941,
+        "language": "Python",
+        "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 7,
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stars": 2675,
+        "language": "Python",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 8,
+        "name": "anomalyco/blood",
+        "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+        "stars": 2046,
+        "language": null,
+        "url": "https://github.com/anomalyco/blood",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 9,
+        "name": "petergpt/cpp-3d-styles",
+        "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+        "stars": 1940,
+        "language": "C++",
+        "url": "https://github.com/petergpt/cpp-3d-styles",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 10,
+        "name": "anomalyco/tear",
+        "description": "Deterministic simulation and model-based testing. Verify your code.",
+        "stars": 1887,
+        "language": "TypeScript",
+        "url": "https://github.com/anomalyco/tear",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 11,
+        "name": "facebookresearch/universal-brain",
+        "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+        "stars": 1672,
+        "language": "Jupyter Notebook",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 12,
+        "name": "warpdotdev/open-factory-spec",
+        "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+        "stars": 1400,
+        "language": null,
+        "url": "https://github.com/warpdotdev/open-factory-spec",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 13,
+        "name": "maobao-ai/banana3-25d-parallax",
+        "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+        "stars": 1287,
+        "language": "Python",
+        "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 14,
+        "name": "51bodila/awesome-chatgpt-trading",
+        "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+        "stars": 1115,
+        "language": "Python",
+        "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 15,
+        "name": "lostfnm/hotd0g",
+        "description": "",
+        "stars": 1053,
+        "language": "Objective-C",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 16,
+        "name": "huami1314/Facet",
+        "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+        "stars": 985,
+        "language": "Swift",
+        "url": "https://github.com/huami1314/Facet",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 17,
+        "name": "ShintoKosei/Opusetta",
+        "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+        "stars": 982,
+        "language": "Kotlin",
+        "url": "https://github.com/ShintoKosei/Opusetta",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 18,
+        "name": "zhenbai123/GPT-code-video-skills",
+        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+        "stars": 923,
+        "language": "Python",
+        "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 19,
+        "name": "erick-hj010/vpngate-auto-sub",
+        "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+        "stars": 910,
+        "language": "Python",
+        "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+        "created": "2026-12-09"
+      },
+      {
+        "rank": 20,
+        "name": "Jaksenc/icon-design",
+        "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+        "stars": 872,
+        "language": "Python",
+        "url": "https://github.com/Jaksenc/icon-design",
+        "created": "2026-12-09"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "authors": [
+          "Wenrui Bao",
+          "Anh Dao",
+          "Chetan Choudhary",
+          "Huanrui Yang",
+          "Di Wu"
+        ],
+        "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho",
+        "url": "http://arxiv.org/abs/2612.22959v1",
+        "pdf": "https://arxiv.org/pdf/2612.22959v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+        "authors": [
+          "Arkan Kautsar",
+          "Shibo Jin"
+        ],
+        "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m",
+        "url": "http://arxiv.org/abs/2612.22952v1",
+        "pdf": "https://arxiv.org/pdf/2612.22952v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "authors": [
+          "Canyu Zhao",
+          "Xunzhi Xiang",
+          "Zhu Yu",
+          "Wenbo Hu",
+          "Kunhao Liu"
+        ],
+        "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state",
+        "url": "http://arxiv.org/abs/2612.22951v1",
+        "pdf": "https://arxiv.org/pdf/2612.22951v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+        "authors": [
+          "Gabrielle Kaili-May Liu",
+          "Ben Bogin",
+          "Shawn Xu",
+          "Dror Marcus",
+          "Shruthi Prabhakara"
+        ],
+        "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-a",
+        "url": "http://arxiv.org/abs/2612.22939v1",
+        "pdf": "https://arxiv.org/pdf/2612.22939v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+        "authors": [
+          "Nengneng Yu",
+          "Peiqing Chen",
+          "Yuchen You",
+          "Sixian Xiong",
+          "Yibo Zhao"
+        ],
+        "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an ",
+        "url": "http://arxiv.org/abs/2612.22935v1",
+        "pdf": "https://arxiv.org/pdf/2612.22935v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+        "authors": [
+          "Haoyan Yang",
+          "Sai Akhil Kogilathota",
+          "Xiang Li",
+          "Solha Park",
+          "Tianming Sha"
+        ],
+        "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-",
+        "url": "http://arxiv.org/abs/2612.22933v1",
+        "pdf": "https://arxiv.org/pdf/2612.22933v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+        "authors": [
+          "Kisung Shin",
+          "Chang-Hoon Jeong",
+          "Hanwool Sul",
+          "Byoung-Tak Zhang"
+        ],
+        "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually for",
+        "url": "http://arxiv.org/abs/2612.22921v1",
+        "pdf": "https://arxiv.org/pdf/2612.22921v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Automated discovery of quantum-enhanced telescopes",
+        "authors": [
+          "Sören Arlt",
+          "Mario Krenn",
+          "Xuemei Gu"
+        ],
+        "summary": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this",
+        "url": "http://arxiv.org/abs/2612.22914v1",
+        "pdf": "https://arxiv.org/pdf/2612.22914v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+        "authors": [
+          "Hamed Amini",
+          "Shohreh Kasaei"
+        ],
+        "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned dista",
+        "url": "http://arxiv.org/abs/2612.22913v1",
+        "pdf": "https://arxiv.org/pdf/2612.22913v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+        "authors": [
+          "Loren Ashfield",
+          "Daniel Rupawalla"
+        ],
+        "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 crite",
+        "url": "http://arxiv.org/abs/2612.22897v1",
+        "pdf": "https://arxiv.org/pdf/2612.22897v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+        "authors": [
+          "Daniel C. Friedman",
+          "Eamon Duede"
+        ],
+        "summary": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attribu",
+        "url": "http://arxiv.org/abs/2612.22864v1",
+        "pdf": "https://arxiv.org/pdf/2612.22864v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+        "authors": [
+          "Jasin Cekinmez",
+          "Addison J. Wu",
+          "Thomas L. Griffiths",
+          "Zhuang Liu",
+          "Karthik Narasimhan"
+        ],
+        "summary": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D",
+        "url": "http://arxiv.org/abs/2612.22831v1",
+        "pdf": "https://arxiv.org/pdf/2612.22831v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+        "authors": [
+          "Francesco Compagno",
+          "Daira Pinto Prieto",
+          "Jan-Christoph Kalo",
+          "Paul Groth"
+        ],
+        "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information ",
+        "url": "http://arxiv.org/abs/2612.22815v1",
+        "pdf": "https://arxiv.org/pdf/2612.22815v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+        "authors": [
+          "Juan Diego Toscano",
+          "Qile Jiang",
+          "George Em Karniadakis"
+        ],
+        "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a cos",
+        "url": "http://arxiv.org/abs/2612.22806v1",
+        "pdf": "https://arxiv.org/pdf/2612.22806v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization",
+        "authors": [
+          "Fred Glover",
+          "Gary Kochenberger",
+          "Haibo Wang"
+        ],
+        "summary": "Variable neighborhood search has popularized multi-neighborhood approaches for optimization. Previously, Strategic Oscillation (SO) employed multiple neighborhoods, varied move types, assessment functions, and feasibility checks (along with other search controls). Adaptive Memory Programming (AMP) i",
+        "url": "http://arxiv.org/abs/2612.22803v1",
+        "pdf": "https://arxiv.org/pdf/2612.22803v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+        "authors": [
+          "Md Imbesat Hassan Rizvi",
+          "Subhabrata Dutta",
+          "Xiaodan Zhu",
+          "Iryna Gurevych"
+        ],
+        "summary": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historical",
+        "url": "http://arxiv.org/abs/2612.22794v1",
+        "pdf": "https://arxiv.org/pdf/2612.22794v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "When Linguistic Annotations Hurt Downstream MT: Causal Evidence from Interlinear Glossed Bribri",
+        "authors": [
+          "Ernesto Garcia-Estrada",
+          "Carlos Escolano",
+          "José A. R. Fonollosa"
+        ],
+        "summary": "When neural machine translation (MT) models are trained to generate intermediate morphosyntactic glosses before translating extremely low-resource languages, translation quality often fails to improve. Prior work attributes this bottleneck to inaccurate generated analyses, resting on an untested pre",
+        "url": "http://arxiv.org/abs/2612.22789v1",
+        "pdf": "https://arxiv.org/pdf/2612.22789v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+        "authors": [
+          "Zihe Zhao",
+          "Yutao Yue"
+        ],
+        "summary": "Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is execute",
+        "url": "http://arxiv.org/abs/2612.22787v1",
+        "pdf": "https://arxiv.org/pdf/2612.22787v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+        "authors": [
+          "Jinwei Zhang",
+          "Mengdi Yu",
+          "Yu Zhang",
+          "Jidong Tian",
+          "Xiaokang Yang"
+        ],
+        "summary": "Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule. In medicinal chemistry, this spans conservative analog design and broader scaffold exploration during hit-to-lead and lead optimization, where the appropriate degree o",
+        "url": "http://arxiv.org/abs/2612.22775v1",
+        "pdf": "https://arxiv.org/pdf/2612.22775v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Weight-Space Programming Needs a Standard Library",
+        "authors": [
+          "Chandrahas Aroori",
+          "Kirah Sapong"
+        ],
+        "summary": "Autonomous coding agents fail at forward-pass-free Weight-Space Programming because modification requires edits on unobserved activations. We build wsp_toolkit, an open-source toolkit that provides primitives across five static-algebra families (contrast profiling, static weight forensics, surgical ",
+        "url": "http://arxiv.org/abs/2612.22773v1",
+        "pdf": "https://arxiv.org/pdf/2612.22773v1",
+        "published": "2026-12-14",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+        "authors": [
+          "Sangli Teng",
+          "Huixuan Cheng",
+          "Andy Yat Ho Liu",
+          "Qiayuan Liao",
+          "Koushil Sreenath"
+        ],
+        "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant s",
+        "url": "http://arxiv.org/abs/2612.22962v1",
+        "pdf": "https://arxiv.org/pdf/2612.22962v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+        "authors": [
+          "Ibrahim Engin Taze",
+          "Martin Masanes Didyk",
+          "Yashar Eftekhar Azam"
+        ],
+        "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving",
+        "url": "http://arxiv.org/abs/2612.22960v1",
+        "pdf": "https://arxiv.org/pdf/2612.22960v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "authors": [
+          "Bihe Zhao",
+          "Xun Wang",
+          "Franziska Boenisch",
+          "Adam Dziedzic"
+        ],
+        "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the",
+        "url": "http://arxiv.org/abs/2612.22953v1",
+        "pdf": "https://arxiv.org/pdf/2612.22953v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "The minimax regret of convex bandits on an interval",
+        "authors": [
+          "Andrew Gao",
+          "William Gao"
+        ],
+        "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence",
+        "url": "http://arxiv.org/abs/2612.22929v1",
+        "pdf": "https://arxiv.org/pdf/2612.22929v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+        "authors": [
+          "Wanying Dou",
+          "Linkai Peng",
+          "Zhixiang Wang",
+          "Ziliang Hong",
+          "Alexander Misharin"
+        ],
+        "summary": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared ",
+        "url": "http://arxiv.org/abs/2612.22920v1",
+        "pdf": "https://arxiv.org/pdf/2612.22920v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+        "authors": [
+          "Sajjad Karimi",
+          "Zuzana Koscova",
+          "Qiao Li",
+          "Gari D. Clifford",
+          "Viola Vaccarino"
+        ],
+        "summary": "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for risk stratification in ischemic heart disease. However, T-wave morphology changes by heart rate, co",
+        "url": "http://arxiv.org/abs/2612.22916v1",
+        "pdf": "https://arxiv.org/pdf/2612.22916v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "Unified Weakly Modular Function Guarantees",
+        "authors": [
+          "Rares-Mihail Neagu",
+          "Sriram Pemmaraju",
+          "Bijaya Adhikari"
+        ],
+        "summary": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that their weighted gradients best approximate the gradient of the full dataset? These questions arise in",
+        "url": "http://arxiv.org/abs/2612.22912v1",
+        "pdf": "https://arxiv.org/pdf/2612.22912v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 28,
+        "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+        "authors": [
+          "Finn Boyer",
+          "Philipp Gessler",
+          "Ross Knapman",
+          "Karin Everschor-Sitte",
+          "Atreya Majumdar"
+        ],
+        "summary": "Reliable transport of magnetic solitons such as skyrmions is hindered by material inhomogeneities that can pin or deflect their motion. Here, we demonstrate that reinforcement learning exploits the skyrmion's motion to achieve adaptive transport without prior knowledge of the defect landscape. Using",
+        "url": "http://arxiv.org/abs/2612.22908v1",
+        "pdf": "https://arxiv.org/pdf/2612.22908v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 29,
+        "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+        "authors": [
+          "Tarun Kumar Sharma"
+        ],
+        "summary": "Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain when every model is small. Across 22 instruction-tuned models from 0.27B to 4.3B parameters on four ",
+        "url": "http://arxiv.org/abs/2612.22896v1",
+        "pdf": "https://arxiv.org/pdf/2612.22896v1",
+        "published": "2026-12-14",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
