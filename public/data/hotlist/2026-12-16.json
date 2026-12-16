@@ -1,0 +1,596 @@
+{
+  "date": "2026-12-16",
+  "generated": "2026-12-16T13:14:24.183756",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 13811,
+        "language": "Python",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "created": "2026-12-15"
+      },
+      {
+        "rank": 2,
+        "name": "51bodila/all-uncensored-ai",
+        "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+        "stars": 7086,
+        "language": "Python",
+        "url": "https://github.com/51bodila/all-uncensored-ai",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 3,
+        "name": "RitOnchain/awesome-free-ai-apis",
+        "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+        "stars": 3022,
+        "language": "Python",
+        "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 4,
+        "name": "ACE-Music/ACE-Music-V1-Flash",
+        "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+        "stars": 2841,
+        "language": "Python",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 5,
+        "name": "anomalyco/blood",
+        "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+        "stars": 2170,
+        "language": null,
+        "url": "https://github.com/anomalyco/blood",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 6,
+        "name": "petergpt/cpp-3d-styles",
+        "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+        "stars": 2056,
+        "language": "C++",
+        "url": "https://github.com/petergpt/cpp-3d-styles",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 7,
+        "name": "anomalyco/tear",
+        "description": "Deterministic simulation and model-based testing. Verify your code.",
+        "stars": 1933,
+        "language": "TypeScript",
+        "url": "https://github.com/anomalyco/tear",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 8,
+        "name": "saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 1668,
+        "language": "JavaScript",
+        "url": "https://github.com/saadkamal/opensky",
+        "created": "2026-12-14"
+      },
+      {
+        "rank": 9,
+        "name": "lostfnm/hotd0g",
+        "description": "",
+        "stars": 1608,
+        "language": "Objective-C",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 10,
+        "name": "51bodila/awesome-chatgpt-trading",
+        "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+        "stars": 1141,
+        "language": "Python",
+        "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 11,
+        "name": "future-agi/omega",
+        "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+        "stars": 1126,
+        "language": "TypeScript",
+        "url": "https://github.com/future-agi/omega",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 12,
+        "name": "huami1314/Facet",
+        "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+        "stars": 1067,
+        "language": "Swift",
+        "url": "https://github.com/huami1314/Facet",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 13,
+        "name": "ShintoKosei/Opusetta",
+        "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+        "stars": 1014,
+        "language": "Kotlin",
+        "url": "https://github.com/ShintoKosei/Opusetta",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 14,
+        "name": "zhenbai123/GPT-code-video-skills",
+        "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+        "stars": 994,
+        "language": "Python",
+        "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 15,
+        "name": "cayden970207/nb3-pixel-character-craft",
+        "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+        "stars": 889,
+        "language": "Python",
+        "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+        "created": "2026-12-13"
+      },
+      {
+        "rank": 16,
+        "name": "seek0999v2/Polaris",
+        "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+        "stars": 864,
+        "language": "JavaScript",
+        "url": "https://github.com/seek0999v2/Polaris",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 17,
+        "name": "hejingzhouai/geminidock",
+        "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+        "stars": 825,
+        "language": "Python",
+        "url": "https://github.com/hejingzhouai/geminidock",
+        "created": "2026-12-12"
+      },
+      {
+        "rank": 18,
+        "name": "O2eg/prompt-and-agent-engineering",
+        "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+        "stars": 822,
+        "language": "Python",
+        "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+        "created": "2026-12-10"
+      },
+      {
+        "rank": 19,
+        "name": "SamG-Coder/ProcThreeTree",
+        "description": "",
+        "stars": 802,
+        "language": "JavaScript",
+        "url": "https://github.com/SamG-Coder/ProcThreeTree",
+        "created": "2026-12-11"
+      },
+      {
+        "rank": 20,
+        "name": "lovisdotio/cloud-lab",
+        "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+        "stars": 763,
+        "language": "JavaScript",
+        "url": "https://github.com/lovisdotio/cloud-lab",
+        "created": "2026-12-12"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+        "authors": [
+          "Ardalan Aryashad",
+          "Parsa Razmara",
+          "Tina Khezresmaeilzadeh",
+          "Sajjad Ghiasvand",
+          "Seyedarmin Azizi"
+        ],
+        "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr",
+        "url": "http://arxiv.org/abs/2612.25148v1",
+        "pdf": "https://arxiv.org/pdf/2612.25148v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+        "authors": [
+          "Yuze Cai",
+          "Zehao Wen",
+          "Justin Ely",
+          "Tuhin Basu",
+          "Yash Jangir"
+        ],
+        "summary": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon",
+        "url": "http://arxiv.org/abs/2612.25144v1",
+        "pdf": "https://arxiv.org/pdf/2612.25144v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "The Case for Machine Cognition",
+        "authors": [
+          "Adrian de Wynter",
+          "Mervat Abassy",
+          "Dominika Agnieszka Długosz",
+          "Xiangjue Dong",
+          "Karolina Drożdż"
+        ],
+        "summary": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with ",
+        "url": "http://arxiv.org/abs/2612.25135v1",
+        "pdf": "https://arxiv.org/pdf/2612.25135v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+        "authors": [
+          "Haochen Luo Qi Liu"
+        ],
+        "summary": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We argue that the bottleneck is structural: audio tokens do not expose the translation symmetry of log-f",
+        "url": "http://arxiv.org/abs/2612.25128v1",
+        "pdf": "https://arxiv.org/pdf/2612.25128v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+        "authors": [
+          "Weiye Hu",
+          "Baijun Chen",
+          "Zhangzheng Tu",
+          "Chen Jing",
+          "Zeming Yang"
+        ],
+        "summary": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). However, rising success rates on a repeatedly practiced task can reflect narrow trajectory memorizatio",
+        "url": "http://arxiv.org/abs/2612.25122v1",
+        "pdf": "https://arxiv.org/pdf/2612.25122v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+        "authors": [
+          "Yuxin Wu",
+          "Hongteng Xu"
+        ],
+        "summary": "Continual model merging aims to merge multiple task-specific models in a streaming manner, yielding a merged model that achieves strong overall performance across all tasks. However, existing methods often suffer from the task oblivion issue, where the accuracy on early arrivals collapses as later t",
+        "url": "http://arxiv.org/abs/2612.25108v1",
+        "pdf": "https://arxiv.org/pdf/2612.25108v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+        "authors": [
+          "Xuan Zhong Feng",
+          "Keying Lyu",
+          "Anas H. Alzahrani"
+        ],
+        "summary": "Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation. Large language models may reduce drafting burden, but unconstrained generation is poorly suited for guideline development because black-box outputs",
+        "url": "http://arxiv.org/abs/2612.25099v1",
+        "pdf": "https://arxiv.org/pdf/2612.25099v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+        "authors": [
+          "Andrzej Kaczmarczyk",
+          "Šimon Schierreich"
+        ],
+        "summary": "Given an instance of a STRIPS planning problem, one can capture its difficulty for width-based search in a single number, its planning width. Recently, Song et al. (ICAPS 2026) showed that deciding whether an instance has width at most $ω$ is PSPACE-complete in general, and coNP-complete for every f",
+        "url": "http://arxiv.org/abs/2612.25088v1",
+        "pdf": "https://arxiv.org/pdf/2612.25088v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+        "authors": [
+          "Ribka Tiruneh",
+          "Joseph A. Kilgore",
+          "Gina C. Adam"
+        ],
+        "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, ",
+        "url": "http://arxiv.org/abs/2612.25084v1",
+        "pdf": "https://arxiv.org/pdf/2612.25084v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Theta: A Foundation Model of Neural Networks",
+        "authors": [
+          "Boris Knyazev",
+          "Urban Lutz",
+          "Damian Falk",
+          "David Jin",
+          "Aron Asefaw"
+        ],
+        "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on",
+        "url": "http://arxiv.org/abs/2612.25075v1",
+        "pdf": "https://arxiv.org/pdf/2612.25075v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+        "authors": [
+          "Wei Sun",
+          "Tenzin Gyaltsen",
+          "Ruofeng Liu",
+          "Linh Tran"
+        ],
+        "summary": "Agent harnesses govern consequential runtime decisions around language models, including tool invocation, persistent-state modification, and error recovery. Optimizing these decisions jointly is challenging: intervention placement determines what can be observed and executed, signals and policies mu",
+        "url": "http://arxiv.org/abs/2612.25069v1",
+        "pdf": "https://arxiv.org/pdf/2612.25069v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+        "authors": [
+          "Max Rizzuto",
+          "Dinah Rabe",
+          "Khoa Lam",
+          "Benjamin Lange",
+          "Shea Brown"
+        ],
+        "summary": "Third-party AI assurance has been the subject of many recent proposals and initiatives as AI system behavior has come under increasing public and legal scrutiny. Many evaluations that are the subject of assurance rely on an LLM-as-a-judge because the volume and complexity of AI outputs make full hum",
+        "url": "http://arxiv.org/abs/2612.25066v1",
+        "pdf": "https://arxiv.org/pdf/2612.25066v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+        "authors": [
+          "Neev Parikh",
+          "Bruce W. Lee",
+          "Thomas Broadley",
+          "Kei Nishimura-Gasparian",
+          "Reilly Haskins"
+        ],
+        "summary": "In this work, we evaluate 13 models as agents and 27 as monitors across 491 pairs of main and side tasks from SHUSHCAST and LinuxArena to track progress from August 2024 to July 2026. Agents receive a main task and a side task, while monitors are told only the main task and asked to detect off task ",
+        "url": "http://arxiv.org/abs/2612.25063v1",
+        "pdf": "https://arxiv.org/pdf/2612.25063v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+        "authors": [
+          "Luisa Porzio",
+          "Ali Aghazadeh Ardebili",
+          "Francesco Gariboldi",
+          "Anthony Tricarico",
+          "Massimo Stella"
+        ],
+        "summary": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 L",
+        "url": "http://arxiv.org/abs/2612.25052v1",
+        "pdf": "https://arxiv.org/pdf/2612.25052v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+        "authors": [
+          "Andrew Ryan"
+        ],
+        "summary": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against t",
+        "url": "http://arxiv.org/abs/2612.25039v1",
+        "pdf": "https://arxiv.org/pdf/2612.25039v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation",
+        "authors": [
+          "Shovan Roy",
+          "Lopamudra Praharaj",
+          "Maanak Gupta"
+        ],
+        "summary": "Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. However, most existing access control approaches evaluate trust only at initial authorization, leaving active sessions vulnerable to post-authentication cyber atta",
+        "url": "http://arxiv.org/abs/2612.25038v1",
+        "pdf": "https://arxiv.org/pdf/2612.25038v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+        "authors": [
+          "Zoe Stanley",
+          "Bita Azari",
+          "Etienne Brisson",
+          "Lotenna Olisaeloka",
+          "Alona Fyshe"
+        ],
+        "summary": "Extended use of AI chatbots is increasingly implicated in a phenomenon sometimes referred to as \"AI psychosis\" or \"AI-associated delusions\": the development of delusion-like belief states in the context of long-term interactions with AI chatbots. We investigate potential affective mechanisms behind ",
+        "url": "http://arxiv.org/abs/2612.25037v1",
+        "pdf": "https://arxiv.org/pdf/2612.25037v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
+        "authors": [
+          "Luca Zhou",
+          "Alessandro Zirilli",
+          "Donato Crisostomi",
+          "Amil Dravid",
+          "Emanuele Rodolà"
+        ],
+        "summary": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concept",
+        "url": "http://arxiv.org/abs/2612.25035v1",
+        "pdf": "https://arxiv.org/pdf/2612.25035v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+        "authors": [
+          "Long Phan",
+          "Jaehyuk J. Lim",
+          "Mantas Mazeika",
+          "Wenyu Zhang",
+          "Kaijian Zou"
+        ],
+        "summary": "Recent advances in AI have fueled growing speculation that AI systems might become conscious, leading some to argue that future AIs could warrant moral consideration or even legal rights. Yet extending legal rights to AIs carries serious risks and creates a slippery slope. In this paper, we introduc",
+        "url": "http://arxiv.org/abs/2612.25026v1",
+        "pdf": "https://arxiv.org/pdf/2612.25026v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+        "authors": [
+          "Yidong Huang",
+          "Subhojyoti Mukherjee",
+          "Krishna Kumar Singh",
+          "Trung Bui",
+          "Branislav Kveton"
+        ],
+        "summary": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models oft",
+        "url": "http://arxiv.org/abs/2612.25016v1",
+        "pdf": "https://arxiv.org/pdf/2612.25016v1",
+        "published": "2026-12-15",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+        "authors": [
+          "Walter Simoncini",
+          "Dheeraj Varghese",
+          "Pedro M. P. Curvo",
+          "Gertjan J. Burghouts",
+          "Cees G. M. Snoek"
+        ],
+        "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop",
+        "url": "http://arxiv.org/abs/2612.25139v1",
+        "pdf": "https://arxiv.org/pdf/2612.25139v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Training for Track & Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+        "authors": [
+          "Benjamin Huth",
+          "Daniel Murnane"
+        ],
+        "summary": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different d",
+        "url": "http://arxiv.org/abs/2612.25133v1",
+        "pdf": "https://arxiv.org/pdf/2612.25133v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+        "authors": [
+          "Borun Shi",
+          "Alfred Clemedtson"
+        ],
+        "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperfor",
+        "url": "http://arxiv.org/abs/2612.25112v1",
+        "pdf": "https://arxiv.org/pdf/2612.25112v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+        "authors": [
+          "Anastasiia Barkina",
+          "Arsenii Varaksin",
+          "Dmitrii Koptev",
+          "Dmitrii Rovnyago",
+          "Vitalii Antipovich"
+        ],
+        "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary sel",
+        "url": "http://arxiv.org/abs/2612.25092v1",
+        "pdf": "https://arxiv.org/pdf/2612.25092v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Recency Decayed Prioritization for Context Estimation in Contextual MDPs",
+        "authors": [
+          "Param Budhraja",
+          "Aditya Gangrade",
+          "Alex Olshevsky",
+          "Venkatesh Saligrama"
+        ],
+        "summary": "Deploying reinforcement learning policies in the real world requires adapting to environments whose dynamics vary with external conditions. We model this using the contextual Markov Decision Process (cMDP) framework, in which a family of environments is indexed by a low-dimensional context that is u",
+        "url": "http://arxiv.org/abs/2612.25083v1",
+        "pdf": "https://arxiv.org/pdf/2612.25083v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "Multiscale Scientific Machine Learning Needs Scale-Resolved Evaluation and Design",
+        "authors": [
+          "Yuxuan Bao",
+          "Xingyue Zhang",
+          "Mars Liyao Gao",
+          "J. Nathan Kutz"
+        ],
+        "summary": "Scientific machine learning often models multiscale systems, whose variability spans many interacting time scales. Machine-learning models of such systems are nevertheless compared with aggregate scores, chiefly the root-mean-square error (RMSE) and the Structural Similarity Index Measure (SSIM). We",
+        "url": "http://arxiv.org/abs/2612.25079v1",
+        "pdf": "https://arxiv.org/pdf/2612.25079v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+        "authors": [
+          "Yasmin Moslem",
+          "John D. Kelleher"
+        ],
+        "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and h",
+        "url": "http://arxiv.org/abs/2612.25078v1",
+        "pdf": "https://arxiv.org/pdf/2612.25078v1",
+        "published": "2026-12-15",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
