@@ -1,0 +1,619 @@
+{
+  "date": "2026-12-21",
+  "generated": "2026-12-21T08:30:55.639313",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "walidboulanouar/freefall",
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "stars": 37096,
+        "language": "Python",
+        "url": "https://github.com/walidboulanouar/freefall",
+        "created": "2026-12-15"
+      },
+      {
+        "rank": 2,
+        "name": "anthropics/rattle",
+        "description": "",
+        "stars": 27282,
+        "language": "Rust",
+        "url": "https://github.com/anthropics/rattle",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 3,
+        "name": "the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 16199,
+        "language": null,
+        "url": "https://github.com/the-shop/mitnc",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 4,
+        "name": "jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 8307,
+        "language": "C",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 5,
+        "name": "azakhary/humanoit",
+        "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+        "stars": 5738,
+        "language": "JavaScript",
+        "url": "https://github.com/azakhary/humanoit",
+        "created": "2026-12-15"
+      },
+      {
+        "rank": 6,
+        "name": "lymvista/DeskDive",
+        "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+        "stars": 4672,
+        "language": "Rust",
+        "url": "https://github.com/lymvista/DeskDive",
+        "created": "2026-12-15"
+      },
+      {
+        "rank": 7,
+        "name": "Bndrwe/bob",
+        "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies.",
+        "stars": 2581,
+        "language": "Python",
+        "url": "https://github.com/Bndrwe/bob",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 8,
+        "name": "SirilLM/siri-llm",
+        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "stars": 2440,
+        "language": "JavaScript",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 9,
+        "name": "emberian/swarmholler",
+        "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "stars": 2134,
+        "language": "Python",
+        "url": "https://github.com/emberian/swarmholler",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 10,
+        "name": "khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "stars": 1803,
+        "language": "Python",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 11,
+        "name": "TiElixir/blender-anything",
+        "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+        "stars": 1706,
+        "language": "Python",
+        "url": "https://github.com/TiElixir/blender-anything",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 12,
+        "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+        "stars": 1650,
+        "language": "C++",
+        "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 13,
+        "name": "tiestorekeeperclient/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "stars": 1531,
+        "language": "HTML",
+        "url": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 14,
+        "name": "51bodila/101-percent-of-astra-6.3",
+        "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+        "stars": 1469,
+        "language": "PowerShell",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 15,
+        "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+        "stars": 1448,
+        "language": null,
+        "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 16,
+        "name": "Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stars": 1322,
+        "language": "TypeScript",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 17,
+        "name": "web-casa/divemakeup",
+        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+        "stars": 1225,
+        "language": "Go",
+        "url": "https://github.com/web-casa/divemakeup",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 18,
+        "name": "yushu-ing/MacOverseas",
+        "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+        "stars": 1189,
+        "language": "Swift",
+        "url": "https://github.com/yushu-ing/MacOverseas",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 19,
+        "name": "RitOnchain/opentick",
+        "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "stars": 1107,
+        "language": "HTML",
+        "url": "https://github.com/RitOnchain/opentick",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 20,
+        "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+        "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.i",
+        "stars": 1052,
+        "language": null,
+        "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
+        "created": "2026-12-15"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+        "authors": [
+          "Rui Li",
+          "Zexin He",
+          "Chengkai Jin",
+          "Zhi Hou",
+          "Xingang Pan"
+        ],
+        "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect",
+        "url": "http://arxiv.org/abs/2612.31345v1",
+        "pdf": "https://arxiv.org/pdf/2612.31345v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+        "authors": [
+          "Ethan Mendes",
+          "Syrine Belakaria",
+          "Alan Ritter",
+          "Jennifer Neville",
+          "Jihoon Tack"
+        ],
+        "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject",
+        "url": "http://arxiv.org/abs/2612.31328v1",
+        "pdf": "https://arxiv.org/pdf/2612.31328v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+        "authors": [
+          "Zirui Yuan",
+          "Tongfei Lyu",
+          "Kai Wan",
+          "Xu Liu",
+          "Zhui Sun"
+        ],
+        "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising ",
+        "url": "http://arxiv.org/abs/2612.31313v1",
+        "pdf": "https://arxiv.org/pdf/2612.31313v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+        "authors": [
+          "Maria-Florina Balcan",
+          "Avrim Blum"
+        ],
+        "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context ",
+        "url": "http://arxiv.org/abs/2612.31309v1",
+        "pdf": "https://arxiv.org/pdf/2612.31309v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+        "authors": [
+          "Zhi-Kai Chen",
+          "Mo-Han Ding",
+          "Wen-Hao Guo",
+          "De-Chuan Zhan",
+          "Han-Jia Ye"
+        ],
+        "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in parallel. Acceptance and correction rules preserve the target distribution. In multi-candidate speculat",
+        "url": "http://arxiv.org/abs/2612.31275v1",
+        "pdf": "https://arxiv.org/pdf/2612.31275v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+        "authors": [
+          "Haizhou Shi",
+          "Srijan Bansal",
+          "Zeyu Liu",
+          "Shrey Pandit",
+          "Yiran Zhao"
+        ],
+        "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,",
+        "url": "http://arxiv.org/abs/2612.31265v1",
+        "pdf": "https://arxiv.org/pdf/2612.31265v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+        "authors": [
+          "Shangxu Ren",
+          "Qiguang Chen",
+          "Yao Lai",
+          "Jinhao Liu",
+          "Liangbo Lei"
+        ],
+        "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving mul",
+        "url": "http://arxiv.org/abs/2612.31262v1",
+        "pdf": "https://arxiv.org/pdf/2612.31262v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Discovery of Adversarial Endgame Chess Positions",
+        "authors": [
+          "Jonathan Rosenthal",
+          "Ananth Shreekumar",
+          "Ruoyu Song",
+          "Raymond Muller",
+          "Zengxiang Lei"
+        ],
+        "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and errors are sparse, we study query-efficient discovery and analysis of such errors using endgame tableba",
+        "url": "http://arxiv.org/abs/2612.31237v1",
+        "pdf": "https://arxiv.org/pdf/2612.31237v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+        "authors": [
+          "Wesley H. Kwan",
+          "Fabiha Neaz",
+          "Dev Mayank Thakkar",
+          "Rakibul Hasan"
+        ],
+        "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent privacy (IDP), a condition ",
+        "url": "http://arxiv.org/abs/2612.31206v1",
+        "pdf": "https://arxiv.org/pdf/2612.31206v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+        "authors": [
+          "Ruihua Luo",
+          "Yuan Guo",
+          "Jiaxuan Li",
+          "Yilong Chen",
+          "Jiani Wu"
+        ],
+        "summary": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientific tasks from resear",
+        "url": "http://arxiv.org/abs/2612.31191v1",
+        "pdf": "https://arxiv.org/pdf/2612.31191v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+        "authors": [
+          "K. Bhargavi",
+          "Muralidhar Kurni"
+        ],
+        "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evidence cannot justify a verdict. We introduce a certificate for threshold rules o",
+        "url": "http://arxiv.org/abs/2612.31172v1",
+        "pdf": "https://arxiv.org/pdf/2612.31172v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
+        "authors": [
+          "Jeffrey Kent",
+          "Robert Ronan",
+          "Gerasimos Lampouras"
+        ],
+        "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely st",
+        "url": "http://arxiv.org/abs/2612.31169v1",
+        "pdf": "https://arxiv.org/pdf/2612.31169v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+        "authors": [
+          "Matt Backus",
+          "Dirk Bergemann",
+          "Soheil Ghili",
+          "Jianliang He",
+          "Xinyang Hu"
+        ],
+        "summary": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out n",
+        "url": "http://arxiv.org/abs/2612.31168v1",
+        "pdf": "https://arxiv.org/pdf/2612.31168v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+        "authors": [
+          "Stefano Simonazzi",
+          "Kamyar Zeinalipour",
+          "Matteo Gabburo",
+          "Daniela Baiamonte",
+          "Elena Fano"
+        ],
+        "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a fa",
+        "url": "http://arxiv.org/abs/2612.31152v1",
+        "pdf": "https://arxiv.org/pdf/2612.31152v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+        "authors": [
+          "Mark Chen",
+          "Andrés Fábrega",
+          "James Austgen",
+          "Samuel Breckenridge",
+          "Amy Zhao"
+        ],
+        "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via",
+        "url": "http://arxiv.org/abs/2612.31144v1",
+        "pdf": "https://arxiv.org/pdf/2612.31144v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+        "authors": [
+          "Kuo-cheng Wu",
+          "Zexin Wei",
+          "Zijie Qiu",
+          "Tan Lee",
+          "Shuquan Ye"
+        ],
+        "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist and a structural motif",
+        "url": "http://arxiv.org/abs/2612.31142v1",
+        "pdf": "https://arxiv.org/pdf/2612.31142v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+        "authors": [
+          "Avirup Das",
+          "Jaeyoung Lee",
+          "Samuel Kaski"
+        ],
+        "summary": "Joint-embedding predictive world models learn visual representations and latent dynamics without reconstructing observations, offering a compact space for planning and optimal control. However, their suitability for control depends on the geometry of the learned coordinates and the structure of the ",
+        "url": "http://arxiv.org/abs/2612.31136v1",
+        "pdf": "https://arxiv.org/pdf/2612.31136v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+        "authors": [
+          "Haijiang Liu",
+          "Chao Gao",
+          "Muzhi Zhou",
+          "Daniel Hershcovich",
+          "Jinguang Gu"
+        ],
+        "summary": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countr",
+        "url": "http://arxiv.org/abs/2612.31127v1",
+        "pdf": "https://arxiv.org/pdf/2612.31127v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "A scalable architecture for learning economic world models",
+        "authors": [
+          "Arnau Quera-Bofarull",
+          "Sebastian Towers",
+          "Sophia Davies",
+          "Maarten Scholl",
+          "José Moran"
+        ],
+        "summary": "The economy is an evolving self-organized complex adaptive system for which improvements in prediction and control would enable better public policy, business, and financial decisions. Despite this, the accuracy of macroeconomic forecasts has hardly improved in the last fifty years. While the AI rev",
+        "url": "http://arxiv.org/abs/2612.31123v1",
+        "pdf": "https://arxiv.org/pdf/2612.31123v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Hardware-Aware Language Model Quantization for a Many-Core AI Inference Accelerator",
+        "authors": [
+          "Muhammad Ahmad",
+          "Khurram Usman Mazher",
+          "Taimur Ahmad",
+          "Nouman Amir",
+          "Saad Bin Nasir"
+        ],
+        "summary": "Edge accelerators for ML/AI workloads are designed around trade-offs between peak performance, memory capacity and bandwidth, power, and cost, with vendor economics driven by volume rather than per-unit margin. Because deployed silicon cannot be refreshed on the cadence of model releases, gains must",
+        "url": "http://arxiv.org/abs/2612.31117v1",
+        "pdf": "https://arxiv.org/pdf/2612.31117v1",
+        "published": "2026-12-18",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "CaRP: Confidence and Reliability in Parsing",
+        "authors": [
+          "Morgan Fung",
+          "Mohammed Wazir Adain",
+          "Ritvik Pandey"
+        ],
+        "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.\n ",
+        "url": "http://arxiv.org/abs/2612.31361v1",
+        "pdf": "https://arxiv.org/pdf/2612.31361v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "authors": [
+          "Kiet A. Nguyen",
+          "Aneesh Vartakavi",
+          "Serdar Cellat",
+          "Ismini Lourentzou"
+        ],
+        "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a ",
+        "url": "http://arxiv.org/abs/2612.31360v1",
+        "pdf": "https://arxiv.org/pdf/2612.31360v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Optimal Sequential Calibration",
+        "authors": [
+          "Georgy Noarov"
+        ],
+        "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adve",
+        "url": "http://arxiv.org/abs/2612.31356v1",
+        "pdf": "https://arxiv.org/pdf/2612.31356v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+        "authors": [
+          "Jason Z. Kim",
+          "Nicolas Perrin-Gilbert",
+          "Erkan Narmanli",
+          "Alexandre Lanau",
+          "Philippe Martin"
+        ],
+        "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that ",
+        "url": "http://arxiv.org/abs/2612.31348v1",
+        "pdf": "https://arxiv.org/pdf/2612.31348v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+        "authors": [
+          "Karol Musielinski",
+          "Fanurs Chi-En Teh",
+          "Artur Dubrawski"
+        ],
+        "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecule",
+        "url": "http://arxiv.org/abs/2612.31335v1",
+        "pdf": "https://arxiv.org/pdf/2612.31335v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+        "authors": [
+          "Barbora Barancikova",
+          "Cristopher Salvi"
+        ],
+        "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean discrepancy (MMD",
+        "url": "http://arxiv.org/abs/2612.31333v1",
+        "pdf": "https://arxiv.org/pdf/2612.31333v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+        "authors": [
+          "Mikele Gajda",
+          "Bissan Ghaddar",
+          "Olivier Gallay"
+        ],
+        "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simu",
+        "url": "http://arxiv.org/abs/2612.31324v1",
+        "pdf": "https://arxiv.org/pdf/2612.31324v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 28,
+        "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+        "authors": [
+          "Niklas Christoph Koser",
+          "Patryk Bartkowiak",
+          "Helge Wrede",
+          "Enrico Ronchi",
+          "Wojtek Pałubicki"
+        ],
+        "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival lo",
+        "url": "http://arxiv.org/abs/2612.31316v1",
+        "pdf": "https://arxiv.org/pdf/2612.31316v1",
+        "published": "2026-12-18",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
