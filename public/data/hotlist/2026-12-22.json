@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-22",
+  "generated": "2026-12-22T08:33:28.545887",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "anthropics/rattle",
+        "description": "",
+        "stars": 30519,
+        "language": "Rust",
+        "url": "https://github.com/anthropics/rattle",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 2,
+        "name": "the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 20603,
+        "language": null,
+        "url": "https://github.com/the-shop/mitnc",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 3,
+        "name": "jonathanmuller/NoModem",
+        "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+        "stars": 10005,
+        "language": "C",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 4,
+        "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+        "stars": 3079,
+        "language": "C++",
+        "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 5,
+        "name": "Bndrwe/bob",
+        "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+        "stars": 2913,
+        "language": "Python",
+        "url": "https://github.com/Bndrwe/bob",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 6,
+        "name": "SirilLM/siri-llm",
+        "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+        "stars": 2562,
+        "language": "JavaScript",
+        "url": "https://github.com/SirilLM/siri-llm",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 7,
+        "name": "emberian/swarmholler",
+        "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+        "stars": 2337,
+        "language": "Python",
+        "url": "https://github.com/emberian/swarmholler",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 8,
+        "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+        "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+        "stars": 2228,
+        "language": "Python",
+        "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 9,
+        "name": "khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "stars": 2016,
+        "language": "Python",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 10,
+        "name": "TiElixir/blender-anything",
+        "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+        "stars": 1897,
+        "language": "Python",
+        "url": "https://github.com/TiElixir/blender-anything",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 11,
+        "name": "Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stars": 1699,
+        "language": "TypeScript",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 12,
+        "name": "51bodila/101-percent-of-astra-6.3",
+        "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+        "stars": 1522,
+        "language": "PowerShell",
+        "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 13,
+        "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
+        "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+        "stars": 1448,
+        "language": null,
+        "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 14,
+        "name": "yushu-ing/MacOverseas",
+        "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
+        "stars": 1333,
+        "language": "Swift",
+        "url": "https://github.com/yushu-ing/MacOverseas",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 15,
+        "name": "web-casa/divemakeup",
+        "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
+        "stars": 1316,
+        "language": "Go",
+        "url": "https://github.com/web-casa/divemakeup",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 16,
+        "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+        "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/",
+        "stars": 1302,
+        "language": "Python",
+        "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 17,
+        "name": "arkanapatrick/AI-Waifu-Generator",
+        "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+        "stars": 1296,
+        "language": "Python",
+        "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+        "created": "2026-12-17"
+      },
+      {
+        "rank": 18,
+        "name": "RitOnchain/opentick",
+        "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "stars": 1291,
+        "language": "HTML",
+        "url": "https://github.com/RitOnchain/opentick",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 19,
+        "name": "xzx34/PaperDraw",
+        "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+        "stars": 1069,
+        "language": "Python",
+        "url": "https://github.com/xzx34/PaperDraw",
+        "created": "2026-12-16"
+      },
+      {
+        "rank": 20,
+        "name": "xuliang2024/lowb",
+        "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+        "stars": 935,
+        "language": "TypeScript",
+        "url": "https://github.com/xuliang2024/lowb",
+        "created": "2026-12-16"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+        "authors": [
+          "Hyojun Ahn",
+          "Emily Jimin Roh",
+          "Hyowoon Seo",
+          "Buru Chang",
+          "Soyi Jung"
+        ],
+        "summary": "Operators of agentic retrieval-augmented generation (RAG) tutors need to set an average serving-cost target per query, yet reinforcement-learning controllers for agentic RAG take no such target. We introduce ORACLE (Offline RL for Agentic RAG with Cost-aware Lyapunov control in Education), which upd",
+        "url": "http://arxiv.org/abs/2612.34804v1",
+        "pdf": "https://arxiv.org/pdf/2612.34804v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning",
+        "authors": [
+          "Kyowoon Lee",
+          "Haedong Jeong"
+        ],
+        "summary": "Compositional diffusion planners generate long-horizon trajectories by composing short local plans that are denoised jointly and kept consistent on their overlaps. However, when local plan distributions are multimodal, averaging incompatible local modes can produce infeasible composed plans. We attr",
+        "url": "http://arxiv.org/abs/2612.34797v1",
+        "pdf": "https://arxiv.org/pdf/2612.34797v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+        "authors": [
+          "Sangho Kim",
+          "Jae Sang Rho",
+          "Hyekyung Ryu",
+          "Jiwon Sung",
+          "Changwan Jo"
+        ],
+        "summary": "Search-query moderation requires a model to distinguish harmful requests from legitimate searches in just a few words and to defer a decision when the available context is insufficient. We ask what reinforcement learning adds to supervised fine-tuning (SFT) when a small model learns these judgments ",
+        "url": "http://arxiv.org/abs/2612.34794v1",
+        "pdf": "https://arxiv.org/pdf/2612.34794v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "SAMPO: A Self-Adaptive Reasoning Framework for UIE via Masked Preference Optimization",
+        "authors": [
+          "Lubingzhi Guo",
+          "Zixuan Yi",
+          "Javier Sanz-Cruzado",
+          "Richard McCreadie"
+        ],
+        "summary": "Universal Information Extraction (UIE) systems translate free text into structured knowledge automatically given a set of target information types to look for. They are an important foundational technology for the construction of knowledge bases and are increasingly relevant to agentic AI to extract",
+        "url": "http://arxiv.org/abs/2612.34791v1",
+        "pdf": "https://arxiv.org/pdf/2612.34791v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Plug-and-Compress with Frozen-model Inversion via per-eXAmple overfitted Token Embeddings",
+        "authors": [
+          "Leonardo Magliolo",
+          "Gabriele Spadaro",
+          "Giuseppe Valenzise",
+          "Enzo Tartaglione"
+        ],
+        "summary": "Extremely low bitrate image compression increasingly relies on pretrained diffusion decoders, whose generative prior synthesizes fine-grained details the bitstream cannot afford. In diffusion-based codecs such as StableCodec, however, the conditioning is purely descriptive, fixed in advance or infer",
+        "url": "http://arxiv.org/abs/2612.34782v1",
+        "pdf": "https://arxiv.org/pdf/2612.34782v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "On the Interaction of Tokens in a Dynamic Field",
+        "authors": [
+          "Yuntao Dai"
+        ],
+        "summary": "Standard autoregressive Transformers face two structural ceilings: an $O(N)$ KV-cache that bottlenecks long-context decoding and length extrapolation, and a fixed depth $L$ that caps multi-step reasoning without verbose Chain-of-Thought (CoT) tokens. Reinterpreting attention as a many-body dynamical",
+        "url": "http://arxiv.org/abs/2612.34778v1",
+        "pdf": "https://arxiv.org/pdf/2612.34778v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+        "authors": [
+          "Jiwei Yang",
+          "Zhengxian Chen",
+          "Pengyi Xiao",
+          "Chaosheng Huang",
+          "Jun Li"
+        ],
+        "summary": "End-to-end driving models rely heavily on large datasets but make limited use of their own planning experience. Can they continue to improve without collecting new driving data? AutoRSI is a framework for recursive selfimprovement in end-to-end autonomous driving. Its Future Motion Encoder (FME) map",
+        "url": "http://arxiv.org/abs/2612.34776v1",
+        "pdf": "https://arxiv.org/pdf/2612.34776v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Safe Policy Improvement From Abstracted Observations: Reliable Offline Reinforcement Learning at Scale",
+        "authors": [
+          "Kasper Engelen",
+          "Marnix Suilen",
+          "Thiago D. Simão",
+          "Nils Jansen",
+          "Frans A. Oliehoek"
+        ],
+        "summary": "Safe policy improvement (SPI) is an offline reinforcement learning problem that seeks a new policy that is guaranteed to outperform the existing one. Specifically, given a fixed dataset collected by a so-called behavior policy, SPI methods reliably compute a new policy that outperforms the behavior ",
+        "url": "http://arxiv.org/abs/2612.34767v1",
+        "pdf": "https://arxiv.org/pdf/2612.34767v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "PaperTrail: Learning to Conduct Scientific Inquiry through Evidence-Grounded Tool Use",
+        "authors": [
+          "Xuan Dong",
+          "Huanyang Zheng",
+          "Tianhao Niu",
+          "Zhe Han",
+          "Yixuan Zhang"
+        ],
+        "summary": "Scientific research requires agents to retrieve literature, interpret multimodal content, and synthesize evidence across papers. However, we observe three main challenges in developing such agents: (1) the scarcity of high-quality multimodal tasks requiring cross-paper and cross-figure evidence inte",
+        "url": "http://arxiv.org/abs/2612.34765v1",
+        "pdf": "https://arxiv.org/pdf/2612.34765v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "Formal Theorem Proving with Lean World Models",
+        "authors": [
+          "Lazar Milikic",
+          "Etienne Bamas",
+          "Vladyslav Shashkov",
+          "Rares-Darius Buhai",
+          "Radu Vintan"
+        ],
+        "summary": "Most recent neural provers write a whole formal proof before Lean checks it, so they run open-loop: without intermediate observations, a wrong assumption about the proof state can derail the attempt. Many also use informal reasoning distilled from larger, more expensive models before writing Lean pr",
+        "url": "http://arxiv.org/abs/2612.34760v1",
+        "pdf": "https://arxiv.org/pdf/2612.34760v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Behavioral Change Supervision for Sequential Decision Making",
+        "authors": [
+          "Liyuan Mao",
+          "Zhi Zhou",
+          "Weinan Zhang",
+          "Xianyuan Zhan"
+        ],
+        "summary": "In this work, we develop a learning paradigm of sequential decision making that extracts and exploits information about behavioral changes (shifts in policy behavior along trajectories). Inherent in the structure of sequential data, this information is crucial yet largely overlooked. We start from t",
+        "url": "http://arxiv.org/abs/2612.34758v1",
+        "pdf": "https://arxiv.org/pdf/2612.34758v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "VAR: Mining Visual Anchors from Vision Encoders for Entity Retrieval in Knowledge-Based Visual Question Answering",
+        "authors": [
+          "Yuantian Zhu",
+          "Wenxuan Guo",
+          "Yuyang Hong",
+          "Zeyu Lei",
+          "Jiaqi Gu"
+        ],
+        "summary": "In knowledge-based visual question answering (KB-VQA), retrieving the gold document is critical for accurate answers and requires matching the question to entities in the knowledge base. However, standard vision encoders often underemphasize subtle, entity-discriminative cues, entangling them with i",
+        "url": "http://arxiv.org/abs/2612.34757v1",
+        "pdf": "https://arxiv.org/pdf/2612.34757v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "RESynth: Reverse Engineering Netlists for Logic Synthesis Tool Identification",
+        "authors": [
+          "Kevin Xu",
+          "Maxwell Guo",
+          "Majd Almudhry",
+          "Justin Park",
+          "Samuel Pagliarini"
+        ],
+        "summary": "Unauthorized usage or theft of proprietary synthesis tool software is a major security concern for electronic design automation (EDA) companies and export control enforcers. EDA vendors currently depend on a variety of licensing techniques to defend their software, but these techniques do not accoun",
+        "url": "http://arxiv.org/abs/2612.34742v1",
+        "pdf": "https://arxiv.org/pdf/2612.34742v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+        "authors": [
+          "Han Qi",
+          "Wenhao Ding",
+          "Shuhong Zheng",
+          "Chaowei Xiao",
+          "Xinshuo Weng"
+        ],
+        "summary": "Anticipating hazards gives autonomous vehicles time to respond and requires both semantic scene understanding and prediction of how interactions may evolve. Vision-language models (VLMs) offer semantic reasoning, while world models (WMs) learn to predict future observations or representations. We in",
+        "url": "http://arxiv.org/abs/2612.34715v1",
+        "pdf": "https://arxiv.org/pdf/2612.34715v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+        "authors": [
+          "Shuqi Lu",
+          "Hongwang Xiao",
+          "Hui Wang",
+          "Haotian Liu",
+          "Angxiao Yue"
+        ],
+        "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous",
+        "url": "http://arxiv.org/abs/2612.34691v1",
+        "pdf": "https://arxiv.org/pdf/2612.34691v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+        "authors": [
+          "Mohit Joshi",
+          "Soumyadeep Nag",
+          "Vasu Sharma",
+          "Amit Sheth"
+        ],
+        "summary": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how m",
+        "url": "http://arxiv.org/abs/2612.34680v1",
+        "pdf": "https://arxiv.org/pdf/2612.34680v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "SAGE: A Guardrailed LLM Tutoring System with Scaffolded Self-Regulated Learning for Adult Education",
+        "authors": [
+          "Kwan Hui Lim",
+          "Jing Ren",
+          "Yimiao Zhang",
+          "Stefanie Chye",
+          "Amy Wong"
+        ],
+        "summary": "We present SAGE (Scaffolded, Audited, Guided Education), a deployable guardrailed LLM tutoring system for adult learners. Left unrestricted, chat assistants often hand over the answer, which can improve in-the-moment performance but may erode the self-regulation that supports durable learning. SAGE ",
+        "url": "http://arxiv.org/abs/2612.34661v1",
+        "pdf": "https://arxiv.org/pdf/2612.34661v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection",
+        "authors": [
+          "Mingyi Zhu",
+          "Jiamu Sun",
+          "Ke-Yue Zhang",
+          "Changshuo Wang",
+          "Haozhen Yan"
+        ],
+        "summary": "Recent advances in video generation have raised growing security concerns, making AI-generated video (AIGV) detection increasingly essential. Existing methods predominantly rely on Multi-modal Large Language Models (MLLMs), but overlook the discrepancies among samples produced by different generatio",
+        "url": "http://arxiv.org/abs/2612.34654v1",
+        "pdf": "https://arxiv.org/pdf/2612.34654v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Multiplicity Is Not Diversity: Replication-Invariant Ensemble Clustering",
+        "authors": [
+          "Jiaxuan Xu",
+          "Yidan Zhang",
+          "Yan Chen",
+          "Yu Guo",
+          "Liang Du"
+        ],
+        "summary": "Ensemble clustering combines multiple base partitions into a consensus, yet most formulations operate on the ensemble as a multiset. Presenting the same decision repeatedly can change the result even though no new decision information is introduced. We study this multiplicity failure in the decision",
+        "url": "http://arxiv.org/abs/2612.34653v1",
+        "pdf": "https://arxiv.org/pdf/2612.34653v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Real-Time Adaptive Tour Recommendation with Agentic AI",
+        "authors": [
+          "Kwan Hui Lim",
+          "Aldy Gunawan",
+          "Carmen Kar Hang Lee"
+        ],
+        "summary": "Tour-recommendation systems, including the recent wave of LLM-based travel planners, typically stop at plan generation: given a user request, they produce a single itinerary and stop. Once the trip starts, however, tourists are left to handle disruptions such as rain, growing queues, transit breakdo",
+        "url": "http://arxiv.org/abs/2612.34647v1",
+        "pdf": "https://arxiv.org/pdf/2612.34647v1",
+        "published": "2026-12-21",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
+        "authors": [
+          "Meng Cao",
+          "Jiexi Liu",
+          "Songcan Chen"
+        ],
+        "summary": "Domain generalization (DG) aims to learn a model from multiple source domains that remains reliable on unseen target domains. Recent studies have sought flat minima in the loss landscape to enhance robustness to diverse input variations, thereby mitigating domain shift in classification tasks. Howev",
+        "url": "http://arxiv.org/abs/2612.35338v1",
+        "pdf": "https://arxiv.org/pdf/2612.35338v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+        "authors": [
+          "Filipe Laitenberger",
+          "Patrick Haller",
+          "Alan Akbik"
+        ],
+        "summary": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architec",
+        "url": "http://arxiv.org/abs/2612.35332v1",
+        "pdf": "https://arxiv.org/pdf/2612.35332v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "When Does the Prediction Goal Change the Next Intervention?",
+        "authors": [
+          "Patrick Cooper",
+          "Alvaro Velasquez"
+        ],
+        "summary": "When does an experimenter need to clarify which outputs matter? For Gaussian responses on a known causal graph, we give a finite test for whether one intervention maximizes predictive information across a range of priorities and scales. A setting can win at both ends of a scale interval and lose in ",
+        "url": "http://arxiv.org/abs/2612.35324v1",
+        "pdf": "https://arxiv.org/pdf/2612.35324v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+        "authors": [
+          "Daniel Palamarchuk",
+          "Zhongzheng Xu",
+          "Sarah Wiegreffe"
+        ],
+        "summary": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and compari",
+        "url": "http://arxiv.org/abs/2612.35319v1",
+        "pdf": "https://arxiv.org/pdf/2612.35319v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Instance Reweighting for Adversarial Training Helps Only Against the Training Attack",
+        "authors": [
+          "Giovanni Scodeller",
+          "Dario Lazzaro",
+          "Emanuele Ledda",
+          "Antonio Emanuele Cinà",
+          "Battista Biggio"
+        ],
+        "summary": "Adversarial training is one of the most effective defenses against adversarial examples, but it is computationally expensive due to the repeated generation of adversarial samples. In practice, efficient yet suboptimal attacks (i.e., PGD) are used during training, motivating approaches that aim to im",
+        "url": "http://arxiv.org/abs/2612.35310v1",
+        "pdf": "https://arxiv.org/pdf/2612.35310v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "Learning Self-Supervised Multimodal Health Time Series Representations by Selecting from a Library of Shared Dynamical Systems",
+        "authors": [
+          "Yenho Chen",
+          "Maxwell A. Xu",
+          "Christopher Rozell"
+        ],
+        "summary": "Multimodal time-series contrastive learning is a promising approach for learning features that track health states across subjects from unlabeled continuous wearable recordings. Many clinical states of interest are defined by their temporal patterns that recur across subjects, or \\emph{shared dynami",
+        "url": "http://arxiv.org/abs/2612.35302v1",
+        "pdf": "https://arxiv.org/pdf/2612.35302v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "Federated Multi-Relational Data Synthesis with Differential Privacy",
+        "authors": [
+          "Gauri Pradhan",
+          "Antti Koskela",
+          "Tejas Kulkarni"
+        ],
+        "summary": "Traditional differentially private data synthesis algorithms predominantly assume centralized access to the protected data. This assumption overlooks the practical setting in which data is horizontally partitioned across multiple clients. If clients synthesize their data independently, combining the",
+        "url": "http://arxiv.org/abs/2612.35274v1",
+        "pdf": "https://arxiv.org/pdf/2612.35274v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 28,
+        "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
+        "authors": [
+          "Robin Hesse",
+          "Amin Parchami-Araghi",
+          "Umut Kaan Kavaklı",
+          "Bernt Schiele"
+        ],
+        "summary": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic",
+        "url": "http://arxiv.org/abs/2612.35258v1",
+        "pdf": "https://arxiv.org/pdf/2612.35258v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 29,
+        "title": "UniRL: A Unified Framework for Generative Reinforcement Learning",
+        "authors": [
+          " UniRL Team"
+        ],
+        "summary": "We present UniRL, a unified programming model and distributed runtime for reinforcement learning across single-stage and composed multimodal generative workflows. UniRL organizes trajectories into stage layers that record decoded outputs, conditioning inputs, rewards, and modality-specific replay st",
+        "url": "http://arxiv.org/abs/2612.35213v1",
+        "pdf": "https://arxiv.org/pdf/2612.35213v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 30,
+        "title": "Recovery Misread as Relapse: Benchmarking Temporal Trajectory Blindness in Social Media Mental Health Screening",
+        "authors": [
+          "Fiza Pathan",
+          "Sudhanshu Kakkar",
+          "Azizul Haque",
+          "Prajakta Belsare",
+          "Moh Khalid Hasan"
+        ],
+        "summary": "Automated social media screening is increasingly explored to identify people needing mental health support. Consider this post: \"Last year I was depressed and hopeless, crying every night and pushing everyone away. These days I'm doing much better.\" Despite several signs of distress, the writer desc",
+        "url": "http://arxiv.org/abs/2612.35202v1",
+        "pdf": "https://arxiv.org/pdf/2612.35202v1",
+        "published": "2026-12-21",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
