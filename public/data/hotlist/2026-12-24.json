@@ -1,0 +1,578 @@
+{
+  "date": "2026-12-24",
+  "generated": "2026-12-24T08:24:07.346922",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "the-shop/mitnc",
+        "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+        "stars": 23739,
+        "language": null,
+        "url": "https://github.com/the-shop/mitnc",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 2,
+        "name": "21ar/open-ui",
+        "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+        "stars": 3846,
+        "language": "Python",
+        "url": "https://github.com/21ar/open-ui",
+        "created": "2026-12-21"
+      },
+      {
+        "rank": 3,
+        "name": "Bndrwe/bob",
+        "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+        "stars": 3620,
+        "language": "Python",
+        "url": "https://github.com/Bndrwe/bob",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 4,
+        "name": "PycKamil/skyfall",
+        "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+        "stars": 2271,
+        "language": "Swift",
+        "url": "https://github.com/PycKamil/skyfall",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 5,
+        "name": "khanhduytran0/3uFPSync",
+        "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+        "stars": 2114,
+        "language": "Python",
+        "url": "https://github.com/khanhduytran0/3uFPSync",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 6,
+        "name": "Taichu-AI/ZDTaichu5.1-4B",
+        "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+        "stars": 1833,
+        "language": "Python",
+        "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 7,
+        "name": "Sudhendra/pretrain-index",
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stars": 1784,
+        "language": "TypeScript",
+        "url": "https://github.com/Sudhendra/pretrain-index",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 8,
+        "name": "RitOnchain/opentick",
+        "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+        "stars": 1483,
+        "language": "HTML",
+        "url": "https://github.com/RitOnchain/opentick",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 9,
+        "name": "whstudio123/ChipCell",
+        "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+        "stars": 1109,
+        "language": "C",
+        "url": "https://github.com/whstudio123/ChipCell",
+        "created": "2026-12-21"
+      },
+      {
+        "rank": 10,
+        "name": "qybaihe/skyphone",
+        "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+        "stars": 1024,
+        "language": "Rust",
+        "url": "https://github.com/qybaihe/skyphone",
+        "created": "2026-12-20"
+      },
+      {
+        "rank": 11,
+        "name": "soci-art/3uFPSync-iOS",
+        "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
+        "stars": 979,
+        "language": "Swift",
+        "url": "https://github.com/soci-art/3uFPSync-iOS",
+        "created": "2026-12-19"
+      },
+      {
+        "rank": 12,
+        "name": "LEXUGE/robotic",
+        "description": "Block known Anthropic source networks",
+        "stars": 876,
+        "language": null,
+        "url": "https://github.com/LEXUGE/robotic",
+        "created": "2026-12-20"
+      },
+      {
+        "rank": 13,
+        "name": "khang99kl/ai-pentest",
+        "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+        "stars": 847,
+        "language": "Python",
+        "url": "https://github.com/khang99kl/ai-pentest",
+        "created": "2026-12-22"
+      },
+      {
+        "rank": 14,
+        "name": "vunokfertoas/codex-jailbreak",
+        "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+        "stars": 823,
+        "language": "Python",
+        "url": "https://github.com/vunokfertoas/codex-jailbreak",
+        "created": "2026-12-21"
+      },
+      {
+        "rank": 15,
+        "name": "shellus/phonelink",
+        "description": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
+        "stars": 781,
+        "language": "Java",
+        "url": "https://github.com/shellus/phonelink",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 16,
+        "name": "binkljinokef/dsh-purge",
+        "description": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
+        "stars": 724,
+        "language": "Python",
+        "url": "https://github.com/binkljinokef/dsh-purge",
+        "created": "2026-12-21"
+      },
+      {
+        "rank": 17,
+        "name": "JoasASantos/artex-arsenal-kit",
+        "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+        "stars": 708,
+        "language": "Python",
+        "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 18,
+        "name": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+        "description": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+        "stars": 651,
+        "language": null,
+        "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 19,
+        "name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+        "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude A",
+        "stars": 634,
+        "language": null,
+        "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+        "created": "2026-12-18"
+      },
+      {
+        "rank": 20,
+        "name": "thom-heinrich/piratecontextprotocol",
+        "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)",
+        "stars": 613,
+        "language": "Python",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "created": "2026-12-20"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+        "authors": [
+          "Weijie Lyu",
+          "Dingyi Dai",
+          "Ming-Hsuan Yang"
+        ],
+        "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle",
+        "url": "http://arxiv.org/abs/2612.39769v1",
+        "pdf": "https://arxiv.org/pdf/2612.39769v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+        "authors": [
+          "Yen-Jen Wang",
+          "Shuying Deng",
+          "Haozhe Jiang",
+          "S. Shankar Sastry",
+          "Haozhi Qi"
+        ],
+        "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur",
+        "url": "http://arxiv.org/abs/2612.39768v1",
+        "pdf": "https://arxiv.org/pdf/2612.39768v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+        "authors": [
+          "Jihyuk Byun",
+          "Jungmyung Wi",
+          "Geewook Kim"
+        ],
+        "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic",
+        "url": "http://arxiv.org/abs/2612.39754v1",
+        "pdf": "https://arxiv.org/pdf/2612.39754v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+        "authors": [
+          "Shang Li",
+          "Muheng Li",
+          "Mohan Jiang",
+          "Dequan Wang",
+          "Wenlong Mou"
+        ],
+        "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for c",
+        "url": "http://arxiv.org/abs/2612.39749v1",
+        "pdf": "https://arxiv.org/pdf/2612.39749v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+        "authors": [
+          "Lennart Röstel",
+          "Johannes Pitz",
+          "Leon Sievers",
+          "Berthold Bäuml"
+        ],
+        "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must",
+        "url": "http://arxiv.org/abs/2612.39744v1",
+        "pdf": "https://arxiv.org/pdf/2612.39744v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "authors": [
+          "Hongbo Zhao",
+          "Fanhu Zeng",
+          "Mingkun Yang",
+          "Fei Zhu",
+          "Zhibo Yang"
+        ],
+        "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v",
+        "url": "http://arxiv.org/abs/2612.39741v1",
+        "pdf": "https://arxiv.org/pdf/2612.39741v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "The Harness: One Agent Harness for Anything that Acts",
+        "authors": [
+          "Sihan Xu",
+          "Zilin Wang",
+          "Hui Shen",
+          "Zhengjie Xu",
+          "Weiyang Jin"
+        ],
+        "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation",
+        "url": "http://arxiv.org/abs/2612.39739v1",
+        "pdf": "https://arxiv.org/pdf/2612.39739v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+        "authors": [
+          "Yosef Sokol"
+        ],
+        "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal activations. We present a black-box method that requires neither, and we evaluate ",
+        "url": "http://arxiv.org/abs/2612.39708v1",
+        "pdf": "https://arxiv.org/pdf/2612.39708v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+        "authors": [
+          "Vijayaraghavan Murali",
+          "Shubham Ugare",
+          "Pengcheng Yin",
+          "Satish Chandra"
+        ],
+        "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editin",
+        "url": "http://arxiv.org/abs/2612.39703v1",
+        "pdf": "https://arxiv.org/pdf/2612.39703v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+        "authors": [
+          "Zechen Zhang",
+          "Yikun Ding",
+          "Junkai Wang",
+          "Junyuan Hong",
+          "Jingjia Peng"
+        ],
+        "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic ",
+        "url": "http://arxiv.org/abs/2612.39702v1",
+        "pdf": "https://arxiv.org/pdf/2612.39702v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+        "authors": [
+          "Mohammad Hosseini",
+          "Enes Burak Bilgin",
+          "Eray Erturk",
+          "Alireza Habibzadeh",
+          "Alper Ozdemir"
+        ],
+        "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activi",
+        "url": "http://arxiv.org/abs/2612.39699v1",
+        "pdf": "https://arxiv.org/pdf/2612.39699v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+        "authors": [
+          "Leszek Sliwko"
+        ],
+        "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomou",
+        "url": "http://arxiv.org/abs/2612.39690v1",
+        "pdf": "https://arxiv.org/pdf/2612.39690v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "WSDM Cup: Writing Agents for Community Notes",
+        "authors": [
+          "Brad Miller",
+          "Nikil Selvam",
+          "Jay Baxter",
+          "Jiansong Chao",
+          "Soham De"
+        ],
+        "summary": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, Instagram, TikTok and YouTube have adopted similar approaches, sometimes displaci",
+        "url": "http://arxiv.org/abs/2612.39668v1",
+        "pdf": "https://arxiv.org/pdf/2612.39668v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+        "authors": [
+          "Leon Swazinna",
+          "Elisabeth Kirsten",
+          "Bruno Demattos Nogueira",
+          "Asja Fischer",
+          "Muhammad Bilal Zafar"
+        ],
+        "summary": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this answer instability, sampling repeated generations across six models, five bench",
+        "url": "http://arxiv.org/abs/2612.39664v1",
+        "pdf": "https://arxiv.org/pdf/2612.39664v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+        "authors": [
+          "Sanjeev Manivannan",
+          "Vinay Chennamolla",
+          "Sharanya Gupta Shathavelli",
+          "Ashish Reddy Tummuri"
+        ],
+        "summary": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We study amortized completion: from k posed RGB frames, answer whether any 3D point is ",
+        "url": "http://arxiv.org/abs/2612.39658v1",
+        "pdf": "https://arxiv.org/pdf/2612.39658v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "From Artificial Intelligence to Synthesized Intelligence: Toward Honest, Capable, and Deterministic Cognition",
+        "authors": [
+          "Kevin McNamara"
+        ],
+        "summary": "Contemporary artificial intelligence systems compress the surface regularities of human-generated data and continue them with remarkable fluency, yet routinely generate plausible but fabricated content. Recent theoretical work has hardened this into formal bounds: calibrated language models must hal",
+        "url": "http://arxiv.org/abs/2612.39655v1",
+        "pdf": "https://arxiv.org/pdf/2612.39655v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "Expert Learning and Aggregation for ECG Classification: Accurate Without Pre-training",
+        "authors": [
+          "Ya Zhou",
+          "Mengyu Duan",
+          "Xiangjie Li",
+          "Zhaohong Sun",
+          "Huaibing Cheng"
+        ],
+        "summary": "Deep learning has substantially advanced automated electrocardiogram (ECG) analysis, with recent approaches increasingly leveraging large-scale pretraining. However, large-scale pretraining often requires substantial training data and computational resources. In this work, we propose ELA-ECG, a two-",
+        "url": "http://arxiv.org/abs/2612.39629v1",
+        "pdf": "https://arxiv.org/pdf/2612.39629v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "authors": [
+          " Venus Team",
+          "Weizhi Chen",
+          "Sunhao Dai",
+          "Yong Deng",
+          "Jigang Ding"
+        ],
+        "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regress",
+        "url": "http://arxiv.org/abs/2612.39625v1",
+        "pdf": "https://arxiv.org/pdf/2612.39625v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+        "authors": [
+          "San Kim",
+          "Jihyun Lee",
+          "Yejin Jeon",
+          "Xiaoyuan Yi",
+          "Xing Xie"
+        ],
+        "summary": "Moral judgments of large language models (LLMs) depend on which moral considerations are applied to a scenario, yet prompting methods leave this choice implicit and unlearned. We propose SIEVE (Schema-Informed Evidence Valuation and Exposure), which is a framework for scenario-adaptive selection of ",
+        "url": "http://arxiv.org/abs/2612.39601v1",
+        "pdf": "https://arxiv.org/pdf/2612.39601v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+        "authors": [
+          "Fahdi Kanavati",
+          "Lucy Katsnith"
+        ],
+        "summary": "Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized. In this manuscript, we present a view for understanding regularized autoencoders, including sparse autoencoders, through PCA. This begins with u",
+        "url": "http://arxiv.org/abs/2612.39595v1",
+        "pdf": "https://arxiv.org/pdf/2612.39595v1",
+        "published": "2026-12-23",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact",
+        "authors": [
+          "Kamrul Hasan"
+        ],
+        "summary": "Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six ",
+        "url": "http://arxiv.org/abs/2612.39747v1",
+        "pdf": "https://arxiv.org/pdf/2612.39747v1",
+        "published": "2026-12-23",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+        "authors": [
+          "Chihan Cui",
+          "Yang Zhou",
+          "Ming Liu"
+        ],
+        "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies",
+        "url": "http://arxiv.org/abs/2612.39729v1",
+        "pdf": "https://arxiv.org/pdf/2612.39729v1",
+        "published": "2026-12-23",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "A harness for evaluating coding agents that build surrogate models",
+        "authors": [
+          "Maxwell Bolt",
+          "Maurice Reimer",
+          "Ilias Bilionis"
+        ],
+        "summary": "Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate ",
+        "url": "http://arxiv.org/abs/2612.39727v1",
+        "pdf": "https://arxiv.org/pdf/2612.39727v1",
+        "published": "2026-12-23",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Axisymmetry-informed Neural Operators",
+        "authors": [
+          "Hao Tang",
+          "Jianwei Chen",
+          "Jiongyu Zhu",
+          "Hao Chen",
+          "Chao Li"
+        ],
+        "summary": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a co",
+        "url": "http://arxiv.org/abs/2612.39725v1",
+        "pdf": "https://arxiv.org/pdf/2612.39725v1",
+        "published": "2026-12-23",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+        "authors": [
+          "Konstantinos Sarantinos",
+          "Gregory Sarantinos"
+        ],
+        "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidden states exiting a loop lie off the input embedding manifold, and in-place updat",
+        "url": "http://arxiv.org/abs/2612.39723v1",
+        "pdf": "https://arxiv.org/pdf/2612.39723v1",
+        "published": "2026-12-23",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+        "authors": [
+          "Muhammad Fazlur Rahman",
+          "Kemas Zakaria",
+          "Joost Ellerbroek",
+          "Jacco Hoekstra"
+        ],
+        "summary": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of perfor",
+        "url": "http://arxiv.org/abs/2612.39707v1",
+        "pdf": "https://arxiv.org/pdf/2612.39707v1",
+        "published": "2026-12-23",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
