@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-29T09:12:20.532821",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 11253,
+        "language": "Rust",
+        "url": "https://github.com/fursonek/smooth",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 2,
+        "name": "yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 7895,
+        "language": "Go",
+        "url": "https://github.com/yetone/alma",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 3,
+        "name": "anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 6325,
+        "language": "C",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 4,
+        "name": "context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 4523,
+        "language": "JavaScript",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 5,
+        "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
+        "stars": 3047,
+        "language": null,
+        "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+        "created": "2026-12-26"
+      },
+      {
+        "rank": 6,
+        "name": "LiteLoaderCC/LiteloaderCC",
+        "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+        "stars": 2808,
+        "language": "JavaScript",
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 7,
+        "name": "rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "stars": 1969,
+        "language": "C++",
+        "url": "https://github.com/rysana-os/ftlc",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 8,
+        "name": "canaone-ca/canada-one",
+        "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+        "stars": 1958,
+        "language": "JavaScript",
+        "url": "https://github.com/canaone-ca/canada-one",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 9,
+        "name": "everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "stars": 1931,
+        "language": "C++",
+        "url": "https://github.com/everettjf/PocketNT",
+        "created": "2026-12-26"
+      },
+      {
+        "rank": 10,
+        "name": "brocketdesign/cat-cursor",
+        "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+        "stars": 1571,
+        "language": "Swift",
+        "url": "https://github.com/brocketdesign/cat-cursor",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 11,
+        "name": "cihataykas/talktofit-3d-exercises",
+        "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+        "stars": 1514,
+        "language": "Python",
+        "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 12,
+        "name": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1265,
+        "language": "Python",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 13,
+        "name": "imetn/homelab-os",
+        "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+        "stars": 1168,
+        "language": "Go",
+        "url": "https://github.com/imetn/homelab-os",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 14,
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "stars": 1120,
+        "language": "Python",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 15,
+        "name": "zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "stars": 1107,
+        "language": "C",
+        "url": "https://github.com/zhinea/tinydroid",
+        "created": "2026-12-28"
+      },
+      {
+        "rank": 16,
+        "name": "Revealer-team/Terminus",
+        "description": "",
+        "stars": 1094,
+        "language": "Objective-C",
+        "url": "https://github.com/Revealer-team/Terminus",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 17,
+        "name": "geliatikah/robrun",
+        "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
+        "stars": 1057,
+        "language": "CSS",
+        "url": "https://github.com/geliatikah/robrun",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 18,
+        "name": "AgentlyLabs/OpenFactory",
+        "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+        "stars": 994,
+        "language": "JavaScript",
+        "url": "https://github.com/AgentlyLabs/OpenFactory",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 19,
+        "name": "devzeroo/PacketTriage",
+        "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
+        "stars": 982,
+        "language": "JavaScript",
+        "url": "https://github.com/devzeroo/PacketTriage",
+        "created": "2026-12-23"
+      },
+      {
+        "rank": 20,
+        "name": "andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "stars": 973,
+        "language": "TypeScript",
+        "url": "https://github.com/andrewtdiz/anime-pilot",
+        "created": "2026-12-26"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+        "authors": [
+          "Gopi Balasingam"
+        ],
+        "summary": "Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated. Weproposeanarchitectureinwhichthemodelneverperformsregulateddeterministic work: it proposes a plan of registe",
+        "url": "http://arxiv.org/abs/2612.45209v1",
+        "pdf": "https://arxiv.org/pdf/2612.45209v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+        "authors": [
+          "A. Constantin",
+          "A. Lukas",
+          "L. A. Nutricati"
+        ],
+        "summary": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a co",
+        "url": "http://arxiv.org/abs/2612.45204v1",
+        "pdf": "https://arxiv.org/pdf/2612.45204v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+        "authors": [
+          "Edwin Kairu",
+          "Noah Shumba"
+        ],
+        "summary": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security operations system buil",
+        "url": "http://arxiv.org/abs/2612.45199v1",
+        "pdf": "https://arxiv.org/pdf/2612.45199v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "ORA: A Controlled Study of Scaffolding and Action Abstraction for Open Robot-Use Agents",
+        "authors": [
+          "Yuanbo Yang",
+          "Yulun Wu",
+          "Shaoxiong Duan",
+          "Quanquan Peng",
+          "Junda Chen"
+        ],
+        "summary": "Robot-use agents let general language models control robots through code and tool calls, without robot-specific training. Their success depends on both the model and the harness around it, yet it remains unclear what open-weight models need from a harness. We present ORA, an open and modular robot-u",
+        "url": "http://arxiv.org/abs/2612.45193v1",
+        "pdf": "https://arxiv.org/pdf/2612.45193v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Real Work Takes Time: Durable Event-Driven Continuation for AI Agents",
+        "authors": [
+          "Mukul Singh"
+        ],
+        "summary": "An agent need not run continuously to keep a long-lived objective. We propose TriggerDSL, a restricted contract for future continuation conditions. A conventional control plane owns checkpoints, observations, and wake delivery; the model runs only for bounded reasoning episodes. The implemented core",
+        "url": "http://arxiv.org/abs/2612.45175v1",
+        "pdf": "https://arxiv.org/pdf/2612.45175v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
+        "authors": [
+          "Simona Ramos",
+          "Vanesa Daza"
+        ],
+        "summary": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information. We distingu",
+        "url": "http://arxiv.org/abs/2612.45149v1",
+        "pdf": "https://arxiv.org/pdf/2612.45149v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "Is AI the new calculator? Gains with the tool and learning without it",
+        "authors": [
+          "Seyed Mahmoud Sajjadi Mohammadabadi"
+        ],
+        "summary": "Generative artificial intelligence (AI) is often called the new calculator: a tool that raises performance in use without weakening what learners can do alone. We tested this claim by separating tests taken with and without the tool. Study 1 synthesized 39 randomized and quasi-experimental studies. ",
+        "url": "http://arxiv.org/abs/2612.45142v1",
+        "pdf": "https://arxiv.org/pdf/2612.45142v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Consciousness in the Light of a Theory of Brain Function",
+        "authors": [
+          "Christoph von der Malsburg"
+        ],
+        "summary": "This conceptual article argues that consistency is a central principle of brain function and a bridge between neural activity and consciousness. Drawing on the Cooperative Net Architecture, it describes how mutually supportive neural patterns can stabilize representations, link sensory information a",
+        "url": "http://arxiv.org/abs/2612.45134v1",
+        "pdf": "https://arxiv.org/pdf/2612.45134v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Local Boxes Are Not Enough: Forced Classifications and Complexity of Box Models for Metric-Temporal Rules",
+        "authors": [
+          "Jan Christian Redlich",
+          "Sebastian Bosse"
+        ],
+        "summary": "Box embeddings of ontologies are trained so that zero loss certifies a logical model. What does such a certificate say about individuals when the rules have metric time windows and refer to measured data, and how hard is it to decide whether a zero-loss model exists? We study these questions for the",
+        "url": "http://arxiv.org/abs/2612.45112v1",
+        "pdf": "https://arxiv.org/pdf/2612.45112v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "There's Something Inside Me: Racing Through a Spiking Language Model",
+        "authors": [
+          "Vova Zakharov"
+        ],
+        "summary": "The idea is a game in which playing changes the weights of a neural network, while the network resists. The network is a small language model, Gemma 3 270M, converted so that its artificial neurons signal in spikes, short pulses like a brain's. Each player is an intruder, one extra spike racing thro",
+        "url": "http://arxiv.org/abs/2612.45098v1",
+        "pdf": "https://arxiv.org/pdf/2612.45098v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Fire and Forget: Simulating a Spiking GPT-2 Spread Across Unreliable Volunteers",
+        "authors": [
+          "Vova Zakharov"
+        ],
+        "summary": "Could a language model too large for any one home computer run on a swarm of volunteers, each hosting a bunch of its neurons and exchanging nothing but spikes? We test the idea in simulation on GPT-2 small, cut into 720 pieces, with machines that die, machines that lie, and messages that get lost. W",
+        "url": "http://arxiv.org/abs/2612.45097v1",
+        "pdf": "https://arxiv.org/pdf/2612.45097v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+        "authors": [
+          "Xuning He",
+          "Zibin Feng",
+          "Qingyuan Shi",
+          "Anping Su",
+          "Binghuan Wang"
+        ],
+        "summary": "Code review is essential for ensuring software quality, which yet usually incurs substantial token consumption and time overhead. Most code review agents follow the paradigm of depth-first reasoning commonly adopted in code generation, where code is constructed incrementally through successive gener",
+        "url": "http://arxiv.org/abs/2612.45092v1",
+        "pdf": "https://arxiv.org/pdf/2612.45092v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+        "authors": [
+          "Xu Lin"
+        ],
+        "summary": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable sta",
+        "url": "http://arxiv.org/abs/2612.45090v1",
+        "pdf": "https://arxiv.org/pdf/2612.45090v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning",
+        "authors": [
+          "Tom Cohen",
+          "Sheer Karny",
+          "Yasith Samaradivakara"
+        ],
+        "summary": "Vision-language models (VLMs) have made significant progress in social reasoning, with open-source models exceeding 70% accuracy on Social-IQ 2.0. Yet these benchmarks offer models a considerable advantage: they are told, implicitly, where to look. In realistic social interactions, the evidence need",
+        "url": "http://arxiv.org/abs/2612.45089v1",
+        "pdf": "https://arxiv.org/pdf/2612.45089v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "In-Space Servicer Reinforcement Learning Locomanipulation: Simulation Training and Ground Testing",
+        "authors": [
+          "Samantha Chapin",
+          "Anthony Iannuzzi",
+          "Roxana Leontie",
+          "Matthew D. Brunner",
+          "Katherine McBryan"
+        ],
+        "summary": "Space robotic assembly and servicing are crucial capabilities for creating and maintaining in-space infrastructure for sustained operations on-orbit and for exploration of other celestial bodies such as the Moon. There is flight heritage for space robotic assembly/servicing, but largely these operat",
+        "url": "http://arxiv.org/abs/2612.45080v1",
+        "pdf": "https://arxiv.org/pdf/2612.45080v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+        "authors": [
+          "Travis Lelle"
+        ],
+        "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax ",
+        "url": "http://arxiv.org/abs/2612.45073v1",
+        "pdf": "https://arxiv.org/pdf/2612.45073v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+        "authors": [
+          "Yanli Jiang",
+          "Changsheng Lu",
+          "Siyu Xia"
+        ],
+        "summary": "Dynamic graph memory can organize changing user interactions into retrievable, time-aware entity relations, enabling agents to handle different tasks in a long-running session. However, incomplete handling of information updates creates a new attack surface. We propose TimingAttack, a novel attack t",
+        "url": "http://arxiv.org/abs/2612.45072v1",
+        "pdf": "https://arxiv.org/pdf/2612.45072v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Measure the Cheap Classifier First: When Does a Mesh of Small Language Models Pay Off?",
+        "authors": [
+          "Vivek Kumar Singh"
+        ],
+        "summary": "When is it worth passing a request from a cheap classifier to a larger language model? We study this in SLMesh, where a TF-IDF classifier answers when confident and a prompted, untuned 7B or 8B model answers otherwise. The tasks are banking intents, weakness classes for vulnerability reports (CVEs) ",
+        "url": "http://arxiv.org/abs/2612.45058v1",
+        "pdf": "https://arxiv.org/pdf/2612.45058v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "SoK: Economics for Decentralization",
+        "authors": [
+          "Zishuo Zhao"
+        ],
+        "summary": "Why would people choose to disperse authority, and why might the same people subsequently entrust it to a few? We study decentralization as a choice of institutions in which the distribution of knowledge, the incentives to act on it, and the allocation of control are jointly determined. An arrangeme",
+        "url": "http://arxiv.org/abs/2612.45046v1",
+        "pdf": "https://arxiv.org/pdf/2612.45046v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "Anchor-TDF: Coupling Temporal-Difference Flows through Discrete Occupancy",
+        "authors": [
+          "Joonho Kim",
+          "Byoung-Tak Zhang"
+        ],
+        "summary": "Geometric horizon models (GHMs) predict a policy's discounted state occupancy directly, avoiding the compounding errors of model-based rollouts. Recently, temporal-difference flows (TD-flows) have learned GHMs with flow matching, leveraging its expressiveness to model multimodal occupancies. With no",
+        "url": "http://arxiv.org/abs/2612.45045v1",
+        "pdf": "https://arxiv.org/pdf/2612.45045v1",
+        "published": "2026-12-28",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
+        "authors": [
+          "Raviraj Joshi"
+        ],
+        "summary": "Large language models (LLMs) are often less accurate on factual questions outside English. We examine whether inference-time reasoning narrows this gap using IndicQuest-v2, a parallel benchmark of 3,471 questions in English and 19 Indic languages. We evaluate 18 models spanning open-weight and close",
+        "url": "http://arxiv.org/abs/2612.45210v1",
+        "pdf": "https://arxiv.org/pdf/2612.45210v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG",
+        "authors": [
+          "Jayabrata Bhaduri",
+          "Emre Yusuf",
+          "Soham Santra"
+        ],
+        "summary": "Generative forecasters for rare events are often given extra structure, such as a topological description of the event, on the assumption that structure helps where data are scarce. We describe Tailrace, a probabilistic forecaster that omits this structure. It draws the severity of the coming extrem",
+        "url": "http://arxiv.org/abs/2612.45194v1",
+        "pdf": "https://arxiv.org/pdf/2612.45194v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Pre-training, Learning Rate and Annotation Budget in Amodal Instance Segmentation: A Controlled Study on Apples and Broccoli",
+        "authors": [
+          "Mehran Tarif",
+          "Mohsen Saadatpour",
+          "Davide Quaglia"
+        ],
+        "summary": "Amodal instance segmentation predicts the complete outline of an object, including the part hidden behind another, which fruit sizing needs and ordinary segmentation does not give. Obtaining it is usually assumed to require pre-training on an amodal corpus. We earlier reported that pre-training on u",
+        "url": "http://arxiv.org/abs/2612.45179v1",
+        "pdf": "https://arxiv.org/pdf/2612.45179v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Regime-Adaptive Tensor Methods under Gradient-Dependent Higher-Order Smoothness",
+        "authors": [
+          "Ewsey Obzherin",
+          "Alexander Gasnikov",
+          "Dmitry Kamzolov"
+        ],
+        "summary": "We consider regularized tensor methods for minimizing a smooth function bounded below. We assume that the variation of the derivative of order $p$ along a segment is controlled by a coefficient that depends on the gradient norm at its starting point. The Tensor-Adaptive Regime Method (TARA) uses thi",
+        "url": "http://arxiv.org/abs/2612.45170v1",
+        "pdf": "https://arxiv.org/pdf/2612.45170v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
+        "authors": [
+          "Yuri Gurov",
+          "Alexander Yusupov",
+          "Andrey Sukhanov"
+        ],
+        "summary": "We present the Fuzzy Prototype Network (FPN), a compact convolutional encoder with explicit fuzzy prototype terms. Training uses augmented views and a self-supervised objective without ground-truth class labels. We evaluate minimal supervision, in which labels are supplied for a small set of selecte",
+        "url": "http://arxiv.org/abs/2612.45161v1",
+        "pdf": "https://arxiv.org/pdf/2612.45161v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition",
+        "authors": [
+          "Wiktor Barańczyk",
+          "Paweł Kapusta",
+          "Piotr Duch"
+        ],
+        "summary": "Isolated sign language recognition (ISLR) maps a single-sign video to a closed-vocabulary gloss. Strong RGB recognisers rely on web corpora of hundreds to thousands of hours, motivating skeleton inputs. We show that far less pretraining suffices for an RGB-only model with a carefully designed loss. ",
+        "url": "http://arxiv.org/abs/2612.45140v1",
+        "pdf": "https://arxiv.org/pdf/2612.45140v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 27,
+        "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
+        "authors": [
+          "Vitaliy Kolodyazhniy"
+        ],
+        "summary": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2004 and 2011 around Kolmogorov's superposition theorem (KST), with learnable piecewise-linear or B-s",
+        "url": "http://arxiv.org/abs/2612.45126v1",
+        "pdf": "https://arxiv.org/pdf/2612.45126v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 28,
+        "title": "Guaranteed Adaptive-K in Recommendations",
+        "authors": [
+          "Nitin Bisht",
+          "Linjiang Guo",
+          "Guandong Xu"
+        ],
+        "summary": "Recommender systems (RS) are crucial in offering personalized suggestions tailored to user preferences. While conventionally, Top-K recommendation approach is widely adopted to constitute a recommendation list, its reliance on fixed recommendation sizes overlooks the diverse needs of users, leading ",
+        "url": "http://arxiv.org/abs/2612.45122v1",
+        "pdf": "https://arxiv.org/pdf/2612.45122v1",
+        "published": "2026-12-28",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
