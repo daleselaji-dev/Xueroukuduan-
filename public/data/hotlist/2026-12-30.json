@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-30",
+  "generated": "2026-12-30T09:02:33.675051",
+  "github": {
+    "title": "GitHub 热门项目",
+    "description": "最近7天新建的高星项目",
+    "items": [
+      {
+        "rank": 1,
+        "name": "fursonek/smooth",
+        "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+        "stars": 12565,
+        "language": "Rust",
+        "url": "https://github.com/fursonek/smooth",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 2,
+        "name": "yetone/alma",
+        "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+        "stars": 8171,
+        "language": "Go",
+        "url": "https://github.com/yetone/alma",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 3,
+        "name": "anomalyco/bloodshot",
+        "description": "A code-first film studio written in Blood",
+        "stars": 7189,
+        "language": "C",
+        "url": "https://github.com/anomalyco/bloodshot",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 4,
+        "name": "context-dot-dev/blood-browser",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 5153,
+        "language": "JavaScript",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 5,
+        "name": "zhinea/tinydroid",
+        "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+        "stars": 2900,
+        "language": "C",
+        "url": "https://github.com/zhinea/tinydroid",
+        "created": "2026-12-28"
+      },
+      {
+        "rank": 6,
+        "name": "everettjf/PocketNT",
+        "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+        "stars": 2760,
+        "language": "C++",
+        "url": "https://github.com/everettjf/PocketNT",
+        "created": "2026-12-26"
+      },
+      {
+        "rank": 7,
+        "name": "andrew-babo/gflow4ai",
+        "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+        "stars": 2112,
+        "language": "TypeScript",
+        "url": "https://github.com/andrew-babo/gflow4ai",
+        "created": "2026-12-29"
+      },
+      {
+        "rank": 8,
+        "name": "rysana-os/ftlc",
+        "description": "FTLC is a C and C++ compiler",
+        "stars": 2092,
+        "language": "C++",
+        "url": "https://github.com/rysana-os/ftlc",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 9,
+        "name": "NarYuki/Droidmony",
+        "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+        "stars": 2041,
+        "language": "Kotlin",
+        "url": "https://github.com/NarYuki/Droidmony",
+        "created": "2026-12-28"
+      },
+      {
+        "rank": 10,
+        "name": "canaone-ca/canada-one",
+        "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+        "stars": 1955,
+        "language": "JavaScript",
+        "url": "https://github.com/canaone-ca/canada-one",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 11,
+        "name": "constantterm/gln",
+        "description": "",
+        "stars": 1868,
+        "language": "Lean",
+        "url": "https://github.com/constantterm/gln",
+        "created": "2026-12-29"
+      },
+      {
+        "rank": 12,
+        "name": "brocketdesign/cat-cursor",
+        "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+        "stars": 1697,
+        "language": "Swift",
+        "url": "https://github.com/brocketdesign/cat-cursor",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 13,
+        "name": "adaptyteam/paywall-expert",
+        "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+        "stars": 1272,
+        "language": "Python",
+        "url": "https://github.com/adaptyteam/paywall-expert",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 14,
+        "name": "AgentlyLabs/OpenFactory",
+        "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+        "stars": 1247,
+        "language": "JavaScript",
+        "url": "https://github.com/AgentlyLabs/OpenFactory",
+        "created": "2026-12-24"
+      },
+      {
+        "rank": 15,
+        "name": "andrewtdiz/anime-pilot",
+        "description": "An anime character built from code in Clay Engine",
+        "stars": 1173,
+        "language": "TypeScript",
+        "url": "https://github.com/andrewtdiz/anime-pilot",
+        "created": "2026-12-26"
+      },
+      {
+        "rank": 16,
+        "name": "Revealer-team/Terminus",
+        "description": "",
+        "stars": 1142,
+        "language": "Objective-C",
+        "url": "https://github.com/Revealer-team/Terminus",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 17,
+        "name": "Symbolia-Assurance/hybrid-cls-v2",
+        "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+        "stars": 1137,
+        "language": "Python",
+        "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 18,
+        "name": "AliSharjeell/BUADive",
+        "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+        "stars": 1115,
+        "language": "Rust",
+        "url": "https://github.com/AliSharjeell/BUADive",
+        "created": "2026-12-25"
+      },
+      {
+        "rank": 19,
+        "name": "FogTsuchikage/Lossless-Scaling-Desktop",
+        "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+        "stars": 1109,
+        "language": "HTML",
+        "url": "https://github.com/FogTsuchikage/Lossless-Scaling-Desktop",
+        "created": "2026-12-29"
+      },
+      {
+        "rank": 20,
+        "name": "EddizEge/nobody",
+        "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+        "stars": 1039,
+        "language": "TypeScript",
+        "url": "https://github.com/EddizEge/nobody",
+        "created": "2026-12-27"
+      }
+    ]
+  },
+  "arxiv": {
+    "title": "arXiv 最新论文",
+    "description": "cs.AI 分类最新提交",
+    "items": [
+      {
+        "rank": 1,
+        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+        "authors": [
+          "Yuxuan Wu",
+          "Gus Xia"
+        ],
+        "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations",
+        "url": "http://arxiv.org/abs/2612.47187v1",
+        "pdf": "https://arxiv.org/pdf/2612.47187v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 2,
+        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+        "authors": [
+          "Dongda Li",
+          "Senem Velipasalar"
+        ],
+        "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level aud",
+        "url": "http://arxiv.org/abs/2612.47170v1",
+        "pdf": "https://arxiv.org/pdf/2612.47170v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 3,
+        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+        "authors": [
+          "Suhwan Choi",
+          "Jaeyoon Jung",
+          "Seonghu Jeon",
+          "Woojin Cheong",
+          "MinSeo Kim"
+        ],
+        "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,",
+        "url": "http://arxiv.org/abs/2612.47164v1",
+        "pdf": "https://arxiv.org/pdf/2612.47164v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 4,
+        "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+        "authors": [
+          "Deepti Gupta",
+          "Lulu Xie",
+          "Akshay Mhatre",
+          "Noujoud Nader",
+          "Lavanya Elluria"
+        ],
+        "summary": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology repor",
+        "url": "http://arxiv.org/abs/2612.47157v1",
+        "pdf": "https://arxiv.org/pdf/2612.47157v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 5,
+        "title": "Trojan Workers in Decentralized LLM Inference",
+        "authors": [
+          "Niccolò Ronchetti"
+        ],
+        "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interio",
+        "url": "http://arxiv.org/abs/2612.47153v1",
+        "pdf": "https://arxiv.org/pdf/2612.47153v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 6,
+        "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+        "authors": [
+          "Siyuan Ma",
+          "Ruotian Peng",
+          "Yuntian Wang",
+          "YuAn Wang",
+          "Yu Qi"
+        ],
+        "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th",
+        "url": "http://arxiv.org/abs/2612.47147v1",
+        "pdf": "https://arxiv.org/pdf/2612.47147v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 7,
+        "title": "Grounding Video Understanding in 4D Motion Evidence",
+        "authors": [
+          "Xuejun Zhang",
+          "Jiateng Liu",
+          "Jeonghwan Kim",
+          "Cheng Qian",
+          "Jiarui Yao"
+        ],
+        "summary": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the objects and events referenced by a question. To address this chal",
+        "url": "http://arxiv.org/abs/2612.47136v1",
+        "pdf": "https://arxiv.org/pdf/2612.47136v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 8,
+        "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+        "authors": [
+          "Hamid Saeedi",
+          "Ali Nouruzi"
+        ],
+        "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected u",
+        "url": "http://arxiv.org/abs/2612.47113v1",
+        "pdf": "https://arxiv.org/pdf/2612.47113v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 9,
+        "title": "Widening Mathematics: On the Two Foci of Mathematics in the Age of AI",
+        "authors": [
+          "Raffaele Marco Carbone",
+          "Marco D'Ambra"
+        ],
+        "summary": "It seems that a new pattern has been settling in mathematics: results obtained with AI models are announced together with a formal version for proof assistants, while academics and experts struggle reading the proofs and understanding them. Terence Tao describes this as a transition from scarcity to",
+        "url": "http://arxiv.org/abs/2612.47111v1",
+        "pdf": "https://arxiv.org/pdf/2612.47111v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 10,
+        "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+        "authors": [
+          "Xiangru Jian",
+          "Zhiang Wu",
+          "Lingwei Gu",
+          "Wei Pang",
+          "Jimmy Lin"
+        ],
+        "summary": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these b",
+        "url": "http://arxiv.org/abs/2612.47105v1",
+        "pdf": "https://arxiv.org/pdf/2612.47105v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 11,
+        "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+        "authors": [
+          "Zida Liang",
+          "Wencai Ye",
+          "Wenjin Wu",
+          "Peng Jiang"
+        ],
+        "summary": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the",
+        "url": "http://arxiv.org/abs/2612.47086v1",
+        "pdf": "https://arxiv.org/pdf/2612.47086v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 12,
+        "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+        "authors": [
+          "Darpan Aswal"
+        ],
+        "summary": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools. However, such tools are only useful if EA benchmarks ca",
+        "url": "http://arxiv.org/abs/2612.47083v1",
+        "pdf": "https://arxiv.org/pdf/2612.47083v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 13,
+        "title": "Discovering Efficient Formulas from Code World Models",
+        "authors": [
+          "Kai Ruan",
+          "Hao Sun"
+        ],
+        "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simula",
+        "url": "http://arxiv.org/abs/2612.47064v1",
+        "pdf": "https://arxiv.org/pdf/2612.47064v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 14,
+        "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+        "authors": [
+          "Pei Ke",
+          "Jingye Wang",
+          "Maolin Sun",
+          "Lan Wang",
+          "Haitao Peng"
+        ],
+        "summary": "Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking,",
+        "url": "http://arxiv.org/abs/2612.47046v1",
+        "pdf": "https://arxiv.org/pdf/2612.47046v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 15,
+        "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+        "authors": [
+          "Anubhav Pandey"
+        ],
+        "summary": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a com",
+        "url": "http://arxiv.org/abs/2612.47039v1",
+        "pdf": "https://arxiv.org/pdf/2612.47039v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 16,
+        "title": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
+        "authors": [
+          "Tawsik Jawad",
+          "Vikram Ravindra"
+        ],
+        "summary": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in th",
+        "url": "http://arxiv.org/abs/2612.47037v1",
+        "pdf": "https://arxiv.org/pdf/2612.47037v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 17,
+        "title": "On JEPA Isotropy",
+        "authors": [
+          "Thomas Y. L. Lin",
+          "Han Liu",
+          "Jerry Yao-Chieh Hu"
+        ],
+        "summary": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle i",
+        "url": "http://arxiv.org/abs/2612.47036v1",
+        "pdf": "https://arxiv.org/pdf/2612.47036v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 18,
+        "title": "Bounded Visual-Token Memory for Streaming VLMs: Structural Priors, Granularity, and Readout Dilution",
+        "authors": [
+          "Haomin Luo",
+          "Ersha Li"
+        ],
+        "summary": "Streaming vision-language models (VLMs) must retain visual evidence online before a query arrives under strict persistent-byte and active-token bounds. Prevailing caches adapt token eviction, cumulative attention, or prototype merging without isolating write rules from spatio-temporal granularity, r",
+        "url": "http://arxiv.org/abs/2612.47016v1",
+        "pdf": "https://arxiv.org/pdf/2612.47016v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 19,
+        "title": "Russian and Brazilian draughts are solved",
+        "authors": [
+          "Victor Naumik",
+          "Vasily Naumik"
+        ],
+        "summary": "We prove that both Russian and Brazilian draughts, two relatives of checkers, are draws: From the starting position, neither player can force a win. For each game, a computer search linked the starting position to tables of solved endgames with more than 600 billion positions. We generated certifica",
+        "url": "http://arxiv.org/abs/2612.47009v1",
+        "pdf": "https://arxiv.org/pdf/2612.47009v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 20,
+        "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+        "authors": [
+          "Jingxian Shuai",
+          "Xiaobin Tan",
+          "Qirui Chen",
+          "Xufei Su",
+          "Quanxu Zhou"
+        ],
+        "summary": "Persistent memory reuses experience across tasks, creating a channel for risk to travel across memory updates. A safe current outcome can coexist with memory that retains source-related risk. We call this retained state memory residue. The MemResidue Test follows three tasks in Answer and Execution ",
+        "url": "http://arxiv.org/abs/2612.47006v1",
+        "pdf": "https://arxiv.org/pdf/2612.47006v1",
+        "published": "2026-12-29",
+        "category": "cs.AI"
+      },
+      {
+        "rank": 21,
+        "title": "Toner: Improving Muon and AdamW with Input Geometry",
+        "authors": [
+          "Mohamad Amin Mohamadi",
+          "Kaiyue Wen",
+          "Tianhao Wang",
+          "Zhiyuan Li"
+        ],
+        "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule th",
+        "url": "http://arxiv.org/abs/2612.47176v1",
+        "pdf": "https://arxiv.org/pdf/2612.47176v1",
+        "published": "2026-12-29",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 22,
+        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+        "authors": [
+          "Khoi Tran",
+          "Minh-Khang Tran",
+          "Minh-Hieu Duong"
+        ],
+        "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints ",
+        "url": "http://arxiv.org/abs/2612.47173v1",
+        "pdf": "https://arxiv.org/pdf/2612.47173v1",
+        "published": "2026-12-29",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 23,
+        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+        "authors": [
+          "Egor Surkov",
+          "Andrey Savochkin",
+          "Grigorii Gulii",
+          "Konstantin Sozykin",
+          "Dmitry Osin"
+        ],
+        "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparis",
+        "url": "http://arxiv.org/abs/2612.47169v1",
+        "pdf": "https://arxiv.org/pdf/2612.47169v1",
+        "published": "2026-12-29",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 24,
+        "title": "Poisson Limits of Bernoulli Bandits",
+        "authors": [
+          "Wenjia Ba",
+          "Lin Fan",
+          "Peter W. Glynn",
+          "J. Michael Harrison"
+        ],
+        "summary": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized po",
+        "url": "http://arxiv.org/abs/2612.47167v1",
+        "pdf": "https://arxiv.org/pdf/2612.47167v1",
+        "published": "2026-12-29",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 25,
+        "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+        "authors": [
+          "Yi Han",
+          "Hai-Xiao Wang"
+        ],
+        "summary": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a sing",
+        "url": "http://arxiv.org/abs/2612.47148v1",
+        "pdf": "https://arxiv.org/pdf/2612.47148v1",
+        "published": "2026-12-29",
+        "category": "cs.LG"
+      },
+      {
+        "rank": 26,
+        "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+        "authors": [
+          "Yohannis Kifle Telila",
+          "Dumindu Tissera",
+          "Katarina Grolinger"
+        ],
+        "summary": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, a",
+        "url": "http://arxiv.org/abs/2612.47137v1",
+        "pdf": "https://arxiv.org/pdf/2612.47137v1",
+        "published": "2026-12-29",
+        "category": "cs.LG"
+      }
+    ]
+  }
+}
